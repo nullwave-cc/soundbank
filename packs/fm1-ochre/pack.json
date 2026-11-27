@@ -1,0 +1,18 @@
+{
+  "name": "fm1-ochre",
+  "title": "Ochre (FM-1)",
+  "author": "nullwave",
+  "kind": "fm1-sounds",
+  "used_by": [
+    "fm1"
+  ],
+  "release": "1.1.0",
+  "files": [
+    {
+      "name": "sounds.json",
+      "bytes": 13530,
+      "sha256": "a4ec7415e99daaa32c17390660d7743167600a054324812350b2341f95e2285d"
+    }
+  ],
+  "licence": "LICENSE.txt"
+}

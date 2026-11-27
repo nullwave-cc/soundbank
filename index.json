@@ -1,0 +1,54 @@
+{
+  "format": "nullwave-soundbank-index",
+  "version": 1,
+  "packs": [
+    {
+      "name": "fm1-gunmetal",
+      "title": "Gunmetal (FM-1)",
+      "kind": "fm1-sounds",
+      "used_by": [
+        "fm1"
+      ],
+      "path": "packs/fm1-gunmetal/",
+      "files": [
+        "sounds.json"
+      ]
+    },
+    {
+      "name": "fm1-ochre",
+      "title": "Ochre (FM-1)",
+      "kind": "fm1-sounds",
+      "used_by": [
+        "fm1"
+      ],
+      "path": "packs/fm1-ochre/",
+      "files": [
+        "sounds.json"
+      ]
+    },
+    {
+      "name": "fm1-parallax",
+      "title": "Parallax (FM-1)",
+      "kind": "fm1-sounds",
+      "used_by": [
+        "fm1"
+      ],
+      "path": "packs/fm1-parallax/",
+      "files": [
+        "sounds.json"
+      ]
+    },
+    {
+      "name": "generaluser-gs",
+      "title": "GeneralUser GS v2.0.3",
+      "kind": "soundfont",
+      "used_by": [
+        "learn"
+      ],
+      "path": "packs/generaluser-gs/",
+      "files": [
+        "GeneralUser-GS.sf2"
+      ]
+    }
+  ]
+}

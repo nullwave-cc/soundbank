@@ -18,6 +18,8 @@ Each pack has its own folder in `packs/`, with:
 - `LICENSE.txt`: the pack's own licence. Packs come from different authors, so each keeps its terms.
 - `pack.json`: its files, with their sizes and SHA-256, and the release they are attached to.
 
+`index.json` lists every pack, so a product can find the ones meant for it.
+
 Small text files (presets, patch lists) can live in the pack's folder. Audio and SoundFont files are attached
 to the soundbank's releases, never committed, so the repository stays small. Releases are numbered for the
 whole soundbank (`1.0.0`, `1.1.0`, ...) and each one carries every pack's files. A product downloads from:
@@ -33,6 +35,9 @@ Adding a pack or changing one makes a new release. Old releases stay, so older a
 | Pack | Used by | Licence |
 | --- | --- | --- |
 | [generaluser-gs](packs/generaluser-gs) | nullwave learn | GeneralUser GS licence (free to use and redistribute) |
+| [fm1-ochre](packs/fm1-ochre) | FM-1 (nullwave editor) | MPL-2.0 |
+| [fm1-gunmetal](packs/fm1-gunmetal) | FM-1 (nullwave editor) | MPL-2.0 |
+| [fm1-parallax](packs/fm1-parallax) | FM-1 (nullwave editor) | MPL-2.0 |
 
 ## Adding a pack
 

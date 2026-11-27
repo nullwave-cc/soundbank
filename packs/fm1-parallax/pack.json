@@ -1,0 +1,18 @@
+{
+  "name": "fm1-parallax",
+  "title": "Parallax (FM-1)",
+  "author": "nullwave",
+  "kind": "fm1-sounds",
+  "used_by": [
+    "fm1"
+  ],
+  "release": "1.1.0",
+  "files": [
+    {
+      "name": "sounds.json",
+      "bytes": 12981,
+      "sha256": "81085cc9aa2195c8f3b54e5d6127b6c28718a7df0951c23416ebe3419f7a6846"
+    }
+  ],
+  "licence": "LICENSE.txt"
+}
