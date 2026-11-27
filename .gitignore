@@ -1,0 +1,9 @@
+# Sound files are published as release assets, not kept in git.
+*.sf2
+*.sf3
+*.wav
+*.aif
+*.aiff
+*.flac
+*.caf
+.DS_Store
