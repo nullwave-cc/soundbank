@@ -4,7 +4,7 @@
   "author": "S. Christian Collins",
   "kind": "soundfont",
   "used_by": ["learn"],
-  "release": "generaluser-gs-v1",
+  "release": "1.0.0",
   "files": [
     { "name": "GeneralUser-GS.sf2", "bytes": 32319396, "sha256": "9575028c7a1f589f5770fccc8cff2734566af40cd26ed836944e9a5152688cfe" }
   ],
