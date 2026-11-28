@@ -20,6 +20,10 @@ Each pack has its own folder in `packs/`, with:
 
 `index.json` lists every pack, so a product can find the ones meant for it.
 
+The FM-1 packs (Ochre, Gunmetal, Parallax) share the FM-1's user slots by type, each sound naming its own slot: USER
+1–3 the basses, 4–6 the motion sounds, 7–9 the leads, 10–12 the keys, 13–15 the pads, 16–18 the drums, 19–21 the
+textures, 22–24 the second basses and drones, 25–27 the hits, 28–30 the effects.
+
 Small text files (presets, patch lists) can live in the pack's folder. Audio and SoundFont files are attached
 to the soundbank's releases, never committed, so the repository stays small. Releases are numbered for the
 whole soundbank (`1.0.0`, `1.1.0`, ...) and each one carries every pack's files. A product downloads from:

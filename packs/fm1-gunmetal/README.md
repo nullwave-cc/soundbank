@@ -1,25 +1,32 @@
 # Gunmetal
 
-Action and dubstep: a growling wobble bass, fuzz guitars, gated stabs, hard drums and hits for a chase or a fight.
+Aggressive action and dubstep: a screaming FM growl, stuttering arps, a synced screaming lead, hammered stabs, a reese, metal impacts and a riser, all moving in time.
 
-Ten sounds for the FM-1, made for nullwave's firmware. The nullwave editor sends the whole pack in one go: each
-sound goes into a user slot, from USER 11 to USER 20, and the first six can go straight onto the six
-channels. The FM-1 has 32 user slots, so all three packs fit at once.
+Ten sounds for the FM-1, made for nullwave's firmware, from its oscillators and modulation only (no samples). The
+nullwave editor sends the whole pack in one go, or the sounds you tick, and can put the first six straight onto the
+six channels.
 
-| Slot | Sound | Engine | Channel | Tags |
-| --- | --- | --- | --- | --- |
-| USER 11 | WOBBLE GROWL | ANALOG | 1 BASS | bass wobble dubstep |
-| USER 12 | GATE STAB | SUPER | 2 ARP | arp stab gated |
-| USER 13 | FUZZ LEAD | PHYS | 3 LEAD | lead guitar distorted |
-| USER 14 | CHUG GUITAR | PHYS | 4 KEYS | keys guitar chug |
-| USER 15 | NEON DREAD | SUPER | 5 PAD | pad dark tension |
-| USER 16 | HARD KIT | DRUM | 6 DRUMS | drums hard dubstep |
-| USER 17 | REESE BASS | ANALOG |   | bass reese dark |
-| USER 18 | TALKING BASS | VOICE |   | bass vocal wobble |
-| USER 19 | TENSION RISER | NOISE |   | fx riser tension |
-| USER 20 | METAL SLAM | NOISE |   | hit metal impact |
+The three FM-1 packs (Ochre, Gunmetal, Parallax) share the FM-1's 32 user slots by type, so the same kind of sound
+sits together on the FM-1: USER 1–3 the basses, 4–6 the motion sounds, 7–9 the leads, 10–12 the keys, 13–15 the
+pads, 16–18 the drums, 19–21 the textures, 22–24 the second basses and drones, 25–27 the hits, 28–30 the effects.
+In each three, Ochre comes first, then Gunmetal, then Parallax. Every pack has the same layout: its first six sounds
+are a band for channels 1–6 (bass, motion, lead, keys, pad, drums).
+
+| Slot | Sound | Category | Engine | Channel | What makes it |
+| --- | --- | --- | --- | --- | --- |
+| USER 2 | SCREAM GROWL | bass | FM6 | 1 BASS | Own FM6 patch with feedback, folded and driven; the LFO wobbles filter and shape in 1/8s. |
+| USER 5 | RUSH STUTTER | motion | SUPER | 2 MOTION | Detuned saw stack arpeggiated up and down in 1/16s through a gated slicer, panned at random. |
+| USER 8 | VOLTAGE SCREAM | lead | SUPER | 3 LEAD | A detuned stack of hard-synced saws: ENV 2 sweeps the sync, the LFO chops its shape in 16ths, fuzzed and wide. |
+| USER 11 | HAMMER STABS | keys | SUPER | 4 KEYS | Detuned square chords over a sub, hard-clipped and stuttered in 16ths by the slicer, the filter snapping each hit. |
+| USER 14 | STEEL HORIZON | pad | SUPER | 5 PAD | Morphing supersaw that swells in over seconds through a slow phaser, wide on the chorus. |
+| USER 17 | BREACH KIT | drums | DRUM | 6 DRUMS | Tight kit tuned down, driven and slightly crushed, with a soft-clip insert for punch. |
+| USER 20 | SHRAPNEL | texture | NOISE |   | Metallic noise, crushed: pitch, filter and pan jump to new values every eighth note, flanged. |
+| USER 23 | REESE TORQUE | bass | SUPER |   | Detuned saws over a heavy sub, the phaser and a slow filter turning underneath. |
+| USER 26 | WARHEAD | hit | FM6 |   | Inharmonic FM6 metal over a sub-octave boom, pitch dropping, into a long reverb. |
+| USER 29 | TENSION RISER | fx | NOISE |   | Resonant noise whose pitch, filter and LFO speed all climb with ENV 2, flanged and wide. |
 
 `sounds.json` is the pack: a `nullwave-pack` file holding each sound as a `nullwave-preset` (the format the editor
-imports and exports, described in the fm1 repository's `docs/EDITOR-PROTOCOL.md`).
+imports and exports, described in the fm1 repository's `docs/EDITOR-PROTOCOL.md`), each with its `category` and its
+own user `slot`.
 
 These sounds are original FM-1 patches made for nullwave.

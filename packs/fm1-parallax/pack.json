@@ -6,12 +6,12 @@
   "used_by": [
     "fm1"
   ],
-  "release": "1.1.0",
+  "release": "1.2.0",
   "files": [
     {
       "name": "sounds.json",
-      "bytes": 12981,
-      "sha256": "81085cc9aa2195c8f3b54e5d6127b6c28718a7df0951c23416ebe3419f7a6846"
+      "bytes": 18481,
+      "sha256": "400063e6f0ce1748f43fea74fef83c8caeefdba1b10298176450d8abf42813aa"
     }
   ],
   "licence": "LICENSE.txt"

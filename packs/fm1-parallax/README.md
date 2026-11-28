@@ -1,25 +1,32 @@
 # Parallax
 
-Vast space: pipe organ, a ticking bell, a choir of air and a pad as wide as a horizon. Patient and huge.
+Vast space and organ: pulsing pedal pipes, a ticking clockwork, a blooming lead, glass bells, a cathedral that swells, frozen hours, a void that blooms and a sweep across the stars.
 
-Ten sounds for the FM-1, made for nullwave's firmware. The nullwave editor sends the whole pack in one go: each
-sound goes into a user slot, from USER 21 to USER 30, and the first six can go straight onto the six
-channels. The FM-1 has 32 user slots, so all three packs fit at once.
+Ten sounds for the FM-1, made for nullwave's firmware, from its oscillators and modulation only (no samples). The
+nullwave editor sends the whole pack in one go, or the sounds you tick, and can put the first six straight onto the
+six channels.
 
-| Slot | Sound | Engine | Channel | Tags |
-| --- | --- | --- | --- | --- |
-| USER 21 | PEDAL ORGAN | WHEEL | 1 BASS | bass organ deep |
-| USER 22 | CLOCKWORK BELL | PHYS | 2 ARP | arp bell ticking |
-| USER 23 | CELESTE FLUTE | WHEEL | 3 LEAD | lead organ flute |
-| USER 24 | STAR CATHEDRAL | WHEEL | 4 KEYS | keys organ cathedral |
-| USER 25 | VAST HORIZON | SUPER | 5 PAD | pad wide space |
-| USER 26 | DISTANT KIT | DRUM | 6 DRUMS | drums soft heartbeat |
-| USER 27 | ORGAN SWELL | WHEEL |   | pad organ swell |
-| USER 28 | ICE CHOIR | VOICE |   | pad choir air |
-| USER 29 | SOLAR WIND | NOISE |   | texture air fx |
-| USER 30 | DRIFTING BELLS | PHYS |   | keys bell space |
+The three FM-1 packs (Ochre, Gunmetal, Parallax) share the FM-1's 32 user slots by type, so the same kind of sound
+sits together on the FM-1: USER 1–3 the basses, 4–6 the motion sounds, 7–9 the leads, 10–12 the keys, 13–15 the
+pads, 16–18 the drums, 19–21 the textures, 22–24 the second basses and drones, 25–27 the hits, 28–30 the effects.
+In each three, Ochre comes first, then Gunmetal, then Parallax. Every pack has the same layout: its first six sounds
+are a band for channels 1–6 (bass, motion, lead, keys, pad, drums).
+
+| Slot | Sound | Category | Engine | Channel | What makes it |
+| --- | --- | --- | --- | --- | --- |
+| USER 3 | PEDAL DEPTHS | bass | WHEEL | 1 BASS | Organ pedal pipes with the sub drawbar out, pulsing every beat: the filter and level breathe at full depth, the rotor turning. |
+| USER 6 | CLOCKWORK | motion | PHYS | 2 MOTION | A tiny struck metal tick repeated in eighths, swinging left and right with the beat: time passing. |
+| USER 9 | NEBULA LEAD | lead | SUPER | 3 LEAD | A wide morphing stack, legato, its shape blooming with ENV 2 and turning every beat, into a long echo. |
+| USER 12 | GLASS BELLS | keys | FM6 | 4 KEYS | Own FM6 bell patch at glassy ratios, every note placed somewhere else in the stereo field. |
+| USER 15 | CATHEDRAL | pad | WHEEL | 5 PAD | Full pipe organ that swells from closed to open over seconds, slow rotor, the biggest reverb. |
+| USER 18 | ORBIT KIT | drums | DRUM | 6 DRUMS | Deep kit tuned down and softened, far away in reverb and echo. |
+| USER 21 | FROZEN HOURS | texture | SUPER |   | A wide morphing stack drifting out of tune, its shape and tone turning over four bars: time held still. |
+| USER 24 | VOID BLOOM | drone | SUPER |   | Wide triangle stack over a heavy sub, its tone drifting over two bars, a phaser crawling. |
+| USER 27 | HULL STRIKE | hit | FM6 |   | FM6 metal with a low thud, its pitch falling, echoing away. |
+| USER 30 | STAR SWEEP | fx | SUPER |   | A massive detuned saw cloud through a resonant filter that sweeps up and down over two bars, flanged, as wide as it goes. |
 
 `sounds.json` is the pack: a `nullwave-pack` file holding each sound as a `nullwave-preset` (the format the editor
-imports and exports, described in the fm1 repository's `docs/EDITOR-PROTOCOL.md`).
+imports and exports, described in the fm1 repository's `docs/EDITOR-PROTOCOL.md`), each with its `category` and its
+own user `slot`.
 
 These sounds are original FM-1 patches made for nullwave.
