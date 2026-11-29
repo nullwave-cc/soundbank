@@ -42,6 +42,7 @@ Adding a pack or changing one makes a new release. Old releases stay, so older a
 | [fm1-ochre](packs/fm1-ochre) | FM-1 (nullwave editor) | MPL-2.0 |
 | [fm1-gunmetal](packs/fm1-gunmetal) | FM-1 (nullwave editor) | MPL-2.0 |
 | [fm1-parallax](packs/fm1-parallax) | FM-1 (nullwave editor) | MPL-2.0 |
+| [fm1-rainlight](packs/fm1-rainlight) | FM-1 (nullwave editor) | MPL-2.0 |
 
 ## Adding a pack
 

@@ -39,6 +39,18 @@
       ]
     },
     {
+      "name": "fm1-rainlight",
+      "title": "Rainlight (FM-1)",
+      "kind": "fm1-sounds",
+      "used_by": [
+        "fm1"
+      ],
+      "path": "packs/fm1-rainlight/",
+      "files": [
+        "sounds.json"
+      ]
+    },
+    {
       "name": "generaluser-gs",
       "title": "GeneralUser GS v2.0.3",
       "kind": "soundfont",
