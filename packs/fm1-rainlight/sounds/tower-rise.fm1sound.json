@@ -97,7 +97,8 @@
           "REV": 120,
           "PAN": 0,
           "DST": 40,
-          "CHO": 127
+          "CHO": 127,
+          "TRIM": 47
         },
         "insert": {
           "INSRT": 6,
@@ -201,7 +202,8 @@
         "env/E2 ATK": 77,
         "env/E2 DEC": 78,
         "env/E2 SUS": 79,
-        "env/E2 REL": 80
+        "env/E2 REL": 80,
+        "fx/TRIM": 133
       },
       "mods": [
         {
