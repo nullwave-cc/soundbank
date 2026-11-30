@@ -1,18 +1,129 @@
 {
-  "name": "fm1-parallax",
-  "title": "Parallax (FM-1)",
+  "fm1pack": 1,
+  "title": "Parallax",
+  "version": "1.4.0",
   "author": "nullwave",
+  "license": "MPL-2.0",
+  "rights": "own",
+  "description": "Vast space and organ: pulsing pedal pipes, a ticking clockwork, a blooming lead, glass bells, a cathedral that swells, frozen hours, a void that blooms and a sweep across the stars.",
+  "sounds": [
+    "sounds/pedal-depths.fm1sound.json",
+    "sounds/clockwork.fm1sound.json",
+    "sounds/nebula-lead.fm1sound.json",
+    "sounds/glass-bells.fm1sound.json",
+    "sounds/cathedral.fm1sound.json",
+    "sounds/orbit-kit.fm1sound.json",
+    "sounds/frozen-hours.fm1sound.json",
+    "sounds/void-bloom.fm1sound.json",
+    "sounds/hull-strike.fm1sound.json",
+    "sounds/star-sweep.fm1sound.json"
+  ],
+  "banks": [
+    {
+      "kind": "dx7-bank",
+      "path": "banks/parallax.syx"
+    }
+  ],
+  "name": "fm1-parallax",
   "kind": "fm1-sounds",
   "used_by": [
     "fm1"
   ],
-  "release": "1.2.0",
+  "release": "1.4.0",
   "files": [
     {
-      "name": "sounds.json",
-      "bytes": 18670,
-      "sha256": "dd93e6c617ac151f8b608d5dfd6da7ffaad85c66c849a34d14b70a186bfced65"
+      "name": "sounds/pedal-depths.fm1sound.json",
+      "bytes": 4699,
+      "sha256": "d66ba0a7d986f65e2323a882b47ee15bf35bf557b1912f102201a9f49238b6da"
+    },
+    {
+      "name": "sounds/clockwork.fm1sound.json",
+      "bytes": 4328,
+      "sha256": "3e6734ce4430df908c9551c581779712fdf29f4557ff6538bf58798cad8b6f58"
+    },
+    {
+      "name": "sounds/nebula-lead.fm1sound.json",
+      "bytes": 4418,
+      "sha256": "9bb0b10d1144194ec63c118e34567ed7480ef988c6889d11547480b1717c24e5"
+    },
+    {
+      "name": "sounds/glass-bells.fm1sound.json",
+      "bytes": 4821,
+      "sha256": "664dd4e096c77b0facaef7d28cc50f4931c3305036614aeb1cc59f302d593c3c"
+    },
+    {
+      "name": "sounds/cathedral.fm1sound.json",
+      "bytes": 4288,
+      "sha256": "209da3f7db3cef57213a6e3742fb0725dea0b32de8012da97ffea829133723c9"
+    },
+    {
+      "name": "sounds/orbit-kit.fm1sound.json",
+      "bytes": 4170,
+      "sha256": "6098f038a218bec84c7f6eb5ebb97dee757d81f8a03563304563dff9c64b335f"
+    },
+    {
+      "name": "sounds/frozen-hours.fm1sound.json",
+      "bytes": 4413,
+      "sha256": "aec5a713a7b0eb1d5e43a8d4e2329c2dea8286ae367189ddb47d6552ed51a606"
+    },
+    {
+      "name": "sounds/void-bloom.fm1sound.json",
+      "bytes": 4445,
+      "sha256": "febd90896635a28180812bc1290c8501954e9bf38229e8aa6e59f42c66247d0b"
+    },
+    {
+      "name": "sounds/hull-strike.fm1sound.json",
+      "bytes": 4598,
+      "sha256": "bc36e16a4321a9d8eb1ccf0ec2fefb2910b35ae549ba515b5ae7c581c4a18b59"
+    },
+    {
+      "name": "sounds/star-sweep.fm1sound.json",
+      "bytes": 4609,
+      "sha256": "f85b43297495c659133a50dfe6816b630a75f0a384f51fd2b62673f5ca90cedb"
+    },
+    {
+      "name": "banks/parallax.syx",
+      "bytes": 4104,
+      "sha256": "63650d499d91ed5ab96eab32791025e4fdcfc219a8a5c3ec99d0f338313e6562"
     }
   ],
-  "licence": "LICENSE.txt"
+  "licence": "LICENSE.txt",
+  "native": {
+    "nullwave": {
+      "name": "parallax",
+      "first_slot": 3,
+      "channels": [
+        {
+          "channel": 1,
+          "role": "BASS",
+          "sound": 0
+        },
+        {
+          "channel": 2,
+          "role": "MOTION",
+          "sound": 1
+        },
+        {
+          "channel": 3,
+          "role": "LEAD",
+          "sound": 2
+        },
+        {
+          "channel": 4,
+          "role": "KEYS",
+          "sound": 3
+        },
+        {
+          "channel": 5,
+          "role": "PAD",
+          "sound": 4
+        },
+        {
+          "channel": 6,
+          "role": "DRUMS",
+          "sound": 5
+        }
+      ]
+    }
+  }
 }

@@ -1,18 +1,129 @@
 {
-  "name": "fm1-ochre",
-  "title": "Ochre (FM-1)",
+  "fm1pack": 1,
+  "title": "Ochre",
+  "version": "1.4.0",
   "author": "nullwave",
+  "license": "MPL-2.0",
+  "rights": "own",
+  "description": "Desert epic: a growling sub, plucked strings in triplets, an FM reed that spins, a throat choir, a temple horn, ritual drums, sand blowing through metal and a surge that climbs. Slow, vast and dusty.",
+  "sounds": [
+    "sounds/basalt-sub.fm1sound.json",
+    "sounds/caravan.fm1sound.json",
+    "sounds/sand-dervish.fm1sound.json",
+    "sounds/oud-strings.fm1sound.json",
+    "sounds/throat-choir.fm1sound.json",
+    "sounds/ritual-drums.fm1sound.json",
+    "sounds/sandstorm.fm1sound.json",
+    "sounds/temple-horn.fm1sound.json",
+    "sounds/stone-boom.fm1sound.json",
+    "sounds/sirocco-surge.fm1sound.json"
+  ],
+  "banks": [
+    {
+      "kind": "dx7-bank",
+      "path": "banks/ochre.syx"
+    }
+  ],
+  "name": "fm1-ochre",
   "kind": "fm1-sounds",
   "used_by": [
     "fm1"
   ],
-  "release": "1.2.0",
+  "release": "1.4.0",
   "files": [
     {
-      "name": "sounds.json",
-      "bytes": 18947,
-      "sha256": "3d663b6d43c18158a6f58ecf56b495b8d3e99565ba2a130aaecdd89a27d61c95"
+      "name": "sounds/basalt-sub.fm1sound.json",
+      "bytes": 4539,
+      "sha256": "edc359dcfee20840e041ba6a89bea5eaa2bb6ea71bc3c3275b4ddabe19e13d99"
+    },
+    {
+      "name": "sounds/caravan.fm1sound.json",
+      "bytes": 4381,
+      "sha256": "0845fd5e1d0cd46bf0c1a18affaabd80205aafcc7560d7cde17a83945dbc87cd"
+    },
+    {
+      "name": "sounds/sand-dervish.fm1sound.json",
+      "bytes": 5134,
+      "sha256": "cf425dc4f8c3c04e5c619b81e1f2c13211dcd37fb12bb123c964a39c12ebfeb6"
+    },
+    {
+      "name": "sounds/oud-strings.fm1sound.json",
+      "bytes": 4309,
+      "sha256": "c54ade7a0952472eee57570cc58524b930b1b4df02e70e505840c6ce49e470ca"
+    },
+    {
+      "name": "sounds/throat-choir.fm1sound.json",
+      "bytes": 4394,
+      "sha256": "383b3e19641d3cbdb1ff7db901ab8af1f451856447d07d2a19c2a4237ed6c575"
+    },
+    {
+      "name": "sounds/ritual-drums.fm1sound.json",
+      "bytes": 4179,
+      "sha256": "82d8e2cccc2c7e069cacdfda30fe291cdd07164e8bbf74231861eef2b6c3b14d"
+    },
+    {
+      "name": "sounds/sandstorm.fm1sound.json",
+      "bytes": 4577,
+      "sha256": "1aee62357b2e9983a13d0f32b162dfaa73f8863bec0a897163fa0ebab830e2ec"
+    },
+    {
+      "name": "sounds/temple-horn.fm1sound.json",
+      "bytes": 5009,
+      "sha256": "770ce55b5722d4e38d109f12d9570490252d9c316e65334212e7722e3ede3ae9"
+    },
+    {
+      "name": "sounds/stone-boom.fm1sound.json",
+      "bytes": 4256,
+      "sha256": "6a32df6e10286f77a30a573a2781ff8a66eb5cf5a879369cd32d1572bc8b6bc8"
+    },
+    {
+      "name": "sounds/sirocco-surge.fm1sound.json",
+      "bytes": 4488,
+      "sha256": "479dcba624fba6e930310d93bec2cbba288a02cee06c66a380b3e906c35be417"
+    },
+    {
+      "name": "banks/ochre.syx",
+      "bytes": 4104,
+      "sha256": "fd1850efba7bbbd61ac56ce68c26a02cedafa1caf2fcd45a012104ec2620ec04"
     }
   ],
-  "licence": "LICENSE.txt"
+  "licence": "LICENSE.txt",
+  "native": {
+    "nullwave": {
+      "name": "ochre",
+      "first_slot": 1,
+      "channels": [
+        {
+          "channel": 1,
+          "role": "BASS",
+          "sound": 0
+        },
+        {
+          "channel": 2,
+          "role": "MOTION",
+          "sound": 1
+        },
+        {
+          "channel": 3,
+          "role": "LEAD",
+          "sound": 2
+        },
+        {
+          "channel": 4,
+          "role": "KEYS",
+          "sound": 3
+        },
+        {
+          "channel": 5,
+          "role": "PAD",
+          "sound": 4
+        },
+        {
+          "channel": 6,
+          "role": "DRUMS",
+          "sound": 5
+        }
+      ]
+    }
+  }
 }

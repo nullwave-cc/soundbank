@@ -1,18 +1,129 @@
 {
-  "name": "fm1-gunmetal",
-  "title": "Gunmetal (FM-1)",
+  "fm1pack": 1,
+  "title": "Gunmetal",
+  "version": "1.4.0",
   "author": "nullwave",
+  "license": "MPL-2.0",
+  "rights": "own",
+  "description": "Aggressive action and dubstep: a screaming FM growl, stuttering arps, a synced screaming lead, hammered stabs, a reese, metal impacts and a riser, all moving in time.",
+  "sounds": [
+    "sounds/scream-growl.fm1sound.json",
+    "sounds/rush-stutter.fm1sound.json",
+    "sounds/voltage-scream.fm1sound.json",
+    "sounds/hammer-stabs.fm1sound.json",
+    "sounds/steel-horizon.fm1sound.json",
+    "sounds/breach-kit.fm1sound.json",
+    "sounds/shrapnel.fm1sound.json",
+    "sounds/reese-torque.fm1sound.json",
+    "sounds/warhead.fm1sound.json",
+    "sounds/tension-riser.fm1sound.json"
+  ],
+  "banks": [
+    {
+      "kind": "dx7-bank",
+      "path": "banks/gunmetal.syx"
+    }
+  ],
+  "name": "fm1-gunmetal",
   "kind": "fm1-sounds",
   "used_by": [
     "fm1"
   ],
-  "release": "1.2.0",
+  "release": "1.4.0",
   "files": [
     {
-      "name": "sounds.json",
-      "bytes": 18756,
-      "sha256": "18d60090c9f9eccba1c39c0be31c6e2c978338609f2661421cdd5cae1b42bf54"
+      "name": "sounds/scream-growl.fm1sound.json",
+      "bytes": 5018,
+      "sha256": "755202edea6986c513fc4d0eb163c4f3da054ff3e5a4ab990d7aaa62ebb7deb1"
+    },
+    {
+      "name": "sounds/rush-stutter.fm1sound.json",
+      "bytes": 4518,
+      "sha256": "257050a97f8e25a71ecc52f14abe56363632948d560613c85b731e198712c948"
+    },
+    {
+      "name": "sounds/voltage-scream.fm1sound.json",
+      "bytes": 4494,
+      "sha256": "fcfee203fa338361d55f69121590eea59d251fd550304adfc99c955121d193e1"
+    },
+    {
+      "name": "sounds/hammer-stabs.fm1sound.json",
+      "bytes": 4494,
+      "sha256": "00282b359eb384cbcbbe5b153c1bc3d518390ac00b911b22aaa396ace3a2ec4d"
+    },
+    {
+      "name": "sounds/steel-horizon.fm1sound.json",
+      "bytes": 4412,
+      "sha256": "ccaf2cabf30882ede5ca90439f27346fab8d040739169bc6bbdf3bb7cc05497a"
+    },
+    {
+      "name": "sounds/breach-kit.fm1sound.json",
+      "bytes": 4089,
+      "sha256": "0799340cb8225c84cf95a96f8f93dda51e2eff0e6ae940225ae48ade770c1701"
+    },
+    {
+      "name": "sounds/shrapnel.fm1sound.json",
+      "bytes": 4572,
+      "sha256": "f792613ef8f6b67e33b34304b2dcb14f28f7eaaef355f2449f8d666a542e1c52"
+    },
+    {
+      "name": "sounds/reese-torque.fm1sound.json",
+      "bytes": 4572,
+      "sha256": "f91038d88ff5ccb4bb98e756f2af1f0da46184ae4c15c12c3a41a954d84d0986"
+    },
+    {
+      "name": "sounds/warhead.fm1sound.json",
+      "bytes": 4666,
+      "sha256": "7390ca44ac23c2a949bcfd65e4538d346814d6672392e8b411f512203dea9420"
+    },
+    {
+      "name": "sounds/tension-riser.fm1sound.json",
+      "bytes": 4447,
+      "sha256": "63c1926289010ca8ec88283361665b2bf5c114aa3adf007c3dbe2f375ecde6ce"
+    },
+    {
+      "name": "banks/gunmetal.syx",
+      "bytes": 4104,
+      "sha256": "120680f9f5e12570cf5de18637215884bafcd00f5fe10303ac687dfe9dc045f4"
     }
   ],
-  "licence": "LICENSE.txt"
+  "licence": "LICENSE.txt",
+  "native": {
+    "nullwave": {
+      "name": "gunmetal",
+      "first_slot": 2,
+      "channels": [
+        {
+          "channel": 1,
+          "role": "BASS",
+          "sound": 0
+        },
+        {
+          "channel": 2,
+          "role": "MOTION",
+          "sound": 1
+        },
+        {
+          "channel": 3,
+          "role": "LEAD",
+          "sound": 2
+        },
+        {
+          "channel": 4,
+          "role": "KEYS",
+          "sound": 3
+        },
+        {
+          "channel": 5,
+          "role": "PAD",
+          "sound": 4
+        },
+        {
+          "channel": 6,
+          "role": "DRUMS",
+          "sound": 5
+        }
+      ]
+    }
+  }
 }

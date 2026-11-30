@@ -1,0 +1,222 @@
+{
+  "fm1sound": 1,
+  "title": "Tension Riser",
+  "author": "nullwave",
+  "license": "MPL-2.0",
+  "category": "fx",
+  "tags": [
+    "fx",
+    "riser",
+    "noise",
+    "build"
+  ],
+  "portable": {
+    "voice": {
+      "mode": "poly"
+    },
+    "amp_env": {
+      "attack_s": 1.95,
+      "decay_s": 4,
+      "sustain": 1,
+      "release_s": 0.423
+    },
+    "lfo": [
+      {
+        "wave": "sine",
+        "rate_hz": 0.221,
+        "to": "cutoff",
+        "depth": 0.476,
+        "unit": "amount"
+      }
+    ],
+    "fx": {
+      "chorus": 0.472,
+      "delay": 0.315,
+      "reverb": 0.63
+    }
+  },
+  "native": {
+    "nullwave": {
+      "version": "0.1.5",
+      "preset": 1,
+      "name": "TENSION RISER",
+      "engine": "NOISE",
+      "category": "fx",
+      "slot": 29,
+      "params": {
+        "env": {
+          "ATK": 100,
+          "REL": 60,
+          "DEC": 127,
+          "SUS": 127,
+          "FLT": 0,
+          "PIT": 0,
+          "SHP": 0,
+          "E2 ATK": 120,
+          "E2 DEC": 127,
+          "E2 SUS": 127,
+          "E2 REL": 40
+        },
+        "filter": {
+          "TYPE": 0,
+          "FILTER": 0,
+          "CUT": 127,
+          "RES": 0,
+          "FILT": 0
+        },
+        "osc": {
+          "MODE": 0,
+          "COLR": 40,
+          "FREQ": 30,
+          "RES": 90,
+          "TRK": 40,
+          "DENS": 0,
+          "DRFT": 60,
+          "CRSH": 0,
+          "VCE": 0,
+          "GLIDE": 0,
+          "GLMOD": 0,
+          "PRIO": 0,
+          "ALLOC": 0,
+          "DETUNE": 20,
+          "SPRD": 0,
+          "MUTE": 0
+        },
+        "fx": {
+          "DLY": 40,
+          "REV": 80,
+          "PAN": 0,
+          "DST": 0,
+          "CHO": 60,
+          "TRIM": 41
+        },
+        "insert": {
+          "INSRT": 7,
+          "A": 20,
+          "B": 110,
+          "C": 110,
+          "MIX": 127
+        },
+        "slicer": {
+          "SLCR": 0,
+          "PAT": 1,
+          "RATE": 1,
+          "DEPTH": 127
+        },
+        "lfo": {
+          "RATE": 30,
+          "WAVE": 0,
+          "PHASE": 0,
+          "FADE": 0,
+          "SYNC": 0,
+          "RETRIG": 0,
+          "POL": 0,
+          "PIT": 0,
+          "CUT": 30,
+          "SHP": 0,
+          "AMP": 0
+        },
+        "arp": {
+          "MODE": 0,
+          "RATE": 3,
+          "OCT": 1,
+          "GATE": 64,
+          "SWG": 0,
+          "PROB": 127,
+          "HOLD": 0,
+          "ORD": 0
+        }
+      },
+      "ids": {
+        "env/ATK": 0,
+        "env/REL": 1,
+        "filter/TYPE": 2,
+        "osc/MODE": 3,
+        "osc/COLR": 4,
+        "osc/FREQ": 5,
+        "osc/RES": 6,
+        "osc/TRK": 7,
+        "osc/DENS": 8,
+        "osc/DRFT": 9,
+        "osc/CRSH": 10,
+        "env/DEC": 11,
+        "env/SUS": 12,
+        "env/FLT": 13,
+        "osc/VCE": 14,
+        "filter/FILTER": 15,
+        "filter/CUT": 16,
+        "filter/RES": 17,
+        "fx/DLY": 18,
+        "fx/REV": 19,
+        "fx/PAN": 20,
+        "fx/DST": 21,
+        "fx/CHO": 22,
+        "insert/INSRT": 23,
+        "insert/A": 24,
+        "insert/B": 25,
+        "insert/C": 26,
+        "insert/MIX": 27,
+        "slicer/SLCR": 28,
+        "slicer/PAT": 29,
+        "slicer/RATE": 30,
+        "slicer/DEPTH": 31,
+        "lfo/RATE": 32,
+        "lfo/WAVE": 33,
+        "lfo/PHASE": 34,
+        "lfo/FADE": 35,
+        "lfo/SYNC": 36,
+        "lfo/RETRIG": 37,
+        "lfo/POL": 38,
+        "lfo/PIT": 39,
+        "lfo/CUT": 40,
+        "lfo/SHP": 41,
+        "lfo/AMP": 42,
+        "env/PIT": 43,
+        "env/SHP": 44,
+        "osc/GLIDE": 45,
+        "osc/GLMOD": 46,
+        "osc/PRIO": 47,
+        "osc/ALLOC": 48,
+        "osc/DETUNE": 49,
+        "osc/SPRD": 50,
+        "osc/MUTE": 51,
+        "arp/MODE": 52,
+        "arp/RATE": 53,
+        "arp/OCT": 54,
+        "arp/GATE": 55,
+        "arp/SWG": 56,
+        "arp/PROB": 57,
+        "arp/HOLD": 58,
+        "arp/ORD": 59,
+        "filter/FILT": 60,
+        "env/E2 ATK": 77,
+        "env/E2 DEC": 78,
+        "env/E2 SUS": 79,
+        "env/E2 REL": 80,
+        "fx/TRIM": 133
+      },
+      "mods": [
+        {
+          "src": "ENV2",
+          "dst": "PIT",
+          "amt": 63
+        },
+        {
+          "src": "ENV2",
+          "dst": "CUT",
+          "amt": 63
+        },
+        {
+          "src": "ENV2",
+          "dst": "LFO",
+          "amt": 63
+        },
+        {
+          "src": "LFO",
+          "dst": "PAN",
+          "amt": 50
+        }
+      ]
+    }
+  }
+}

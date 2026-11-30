@@ -25,8 +25,11 @@ are a band for channels 1–6 (bass, motion, lead, keys, pad, drums).
 | USER 26 | WARHEAD | hit | FM6 |   | Inharmonic FM6 metal over a sub-octave boom, pitch dropping, into a long reverb. |
 | USER 29 | TENSION RISER | fx | NOISE |   | Resonant noise whose pitch, filter and LFO speed all climb with ENV 2, flanged and wide. |
 
-`sounds.json` is the pack: a `nullwave-pack` file holding each sound as a `nullwave-preset` (the format the editor
-imports and exports, described in the fm1 repository's `docs/EDITOR-PROTOCOL.md`), each with its `category` and its
-own user `slot`.
+The pack follows the FM-1 sounds standard (github.com/nullwave-cc/fm1-sounds-standard): `pack.json`, then each sound
+in `sounds/` as a `.fm1sound.json`, in the pack's order. Each sound carries nullwave's own block (`native.nullwave`:
+the preset exactly as the FM-1 keeps it, its values named as the FM-1 shows them, its category and its own user slot),
+a portable description in real units for other firmwares, and for FM6 sounds the patch as a DX7 voice.
+`banks/gunmetal.syx` holds the pack's FM6 sounds as a DX7 32-voice bank, for a DX7, its emulations, or FM6's bank
+slots.
 
 These sounds are original FM-1 patches made for nullwave.

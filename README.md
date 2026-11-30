@@ -18,15 +18,23 @@ Each pack has its own folder in `packs/`, with:
 - `LICENSE.txt`: the pack's own licence. Packs come from different authors, so each keeps its terms.
 - `pack.json`: its files, with their sizes and SHA-256, and the release they are attached to.
 
-`index.json` lists every pack, so a product can find the ones meant for it.
+The FM-1 packs follow the [FM-1 sounds standard](https://github.com/nullwave-cc/fm1-sounds-standard): their
+`pack.json` is also the standard's (`fm1pack`, the sounds in order, the licence, the rights), each sound is a
+`sounds/<name>.fm1sound.json` and `banks/<pack>.syx` holds the pack's FM6 sounds as a DX7 32-voice bank. nullwave's own
+layout (the user slots, the channels, the pack's short name) is in the `native.nullwave` blocks, so the editor plays
+each sound exactly as it was made, and any firmware or tool that reads the standard gets the sounds too.
+
+`index.json` lists every pack, so a product can find the ones meant for it (`"layout": "fm1pack"` marks a pack in the
+standard).
 
 The FM-1 packs (Ochre, Gunmetal, Parallax) share the FM-1's user slots by type, each sound naming its own slot: USER
 1–3 the basses, 4–6 the motion sounds, 7–9 the leads, 10–12 the keys, 13–15 the pads, 16–18 the drums, 19–21 the
 textures, 22–24 the second basses and drones, 25–27 the hits, 28–30 the effects.
 
-Small text files (presets, patch lists) can live in the pack's folder. Audio and SoundFont files are attached
-to the soundbank's releases, never committed, so the repository stays small. Releases are numbered for the
-whole soundbank (`1.0.0`, `1.1.0`, ...) and each one carries every pack's files. A product downloads from:
+Small text files (presets, patch lists, sound files) can live in the pack's folder, in subfolders too. Audio and
+SoundFont files are attached to the soundbank's releases, never committed, so the repository stays small. Releases are
+numbered for the whole soundbank (`1.0.0`, `1.1.0`, ...) and each one carries every pack's files. A product downloads
+from:
 
 ```
 https://github.com/nullwave-cc/soundbank/releases/download/<version>/<file>

@@ -11,8 +11,19 @@
       ],
       "path": "packs/fm1-gunmetal/",
       "files": [
-        "sounds.json"
-      ]
+        "sounds/scream-growl.fm1sound.json",
+        "sounds/rush-stutter.fm1sound.json",
+        "sounds/voltage-scream.fm1sound.json",
+        "sounds/hammer-stabs.fm1sound.json",
+        "sounds/steel-horizon.fm1sound.json",
+        "sounds/breach-kit.fm1sound.json",
+        "sounds/shrapnel.fm1sound.json",
+        "sounds/reese-torque.fm1sound.json",
+        "sounds/warhead.fm1sound.json",
+        "sounds/tension-riser.fm1sound.json",
+        "banks/gunmetal.syx"
+      ],
+      "layout": "fm1pack"
     },
     {
       "name": "fm1-ochre",
@@ -23,8 +34,19 @@
       ],
       "path": "packs/fm1-ochre/",
       "files": [
-        "sounds.json"
-      ]
+        "sounds/basalt-sub.fm1sound.json",
+        "sounds/caravan.fm1sound.json",
+        "sounds/sand-dervish.fm1sound.json",
+        "sounds/oud-strings.fm1sound.json",
+        "sounds/throat-choir.fm1sound.json",
+        "sounds/ritual-drums.fm1sound.json",
+        "sounds/sandstorm.fm1sound.json",
+        "sounds/temple-horn.fm1sound.json",
+        "sounds/stone-boom.fm1sound.json",
+        "sounds/sirocco-surge.fm1sound.json",
+        "banks/ochre.syx"
+      ],
+      "layout": "fm1pack"
     },
     {
       "name": "fm1-parallax",
@@ -35,8 +57,19 @@
       ],
       "path": "packs/fm1-parallax/",
       "files": [
-        "sounds.json"
-      ]
+        "sounds/pedal-depths.fm1sound.json",
+        "sounds/clockwork.fm1sound.json",
+        "sounds/nebula-lead.fm1sound.json",
+        "sounds/glass-bells.fm1sound.json",
+        "sounds/cathedral.fm1sound.json",
+        "sounds/orbit-kit.fm1sound.json",
+        "sounds/frozen-hours.fm1sound.json",
+        "sounds/void-bloom.fm1sound.json",
+        "sounds/hull-strike.fm1sound.json",
+        "sounds/star-sweep.fm1sound.json",
+        "banks/parallax.syx"
+      ],
+      "layout": "fm1pack"
     },
     {
       "name": "fm1-rainlight",
@@ -47,8 +80,19 @@
       ],
       "path": "packs/fm1-rainlight/",
       "files": [
-        "sounds.json"
-      ]
+        "sounds/night-sub.fm1sound.json",
+        "sounds/glass-echo.fm1sound.json",
+        "sounds/smoke-reed.fm1sound.json",
+        "sounds/skyline-brass.fm1sound.json",
+        "sounds/rain-strings.fm1sound.json",
+        "sounds/wet-room-kit.fm1sound.json",
+        "sounds/metal-rain.fm1sound.json",
+        "sounds/underpass.fm1sound.json",
+        "sounds/far-thunder.fm1sound.json",
+        "sounds/tower-rise.fm1sound.json",
+        "banks/rainlight.syx"
+      ],
+      "layout": "fm1pack"
     },
     {
       "name": "generaluser-gs",
