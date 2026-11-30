@@ -55,6 +55,7 @@
       "name": "NIGHT SUB",
       "engine": "ANALOG",
       "category": "bass",
+      "slot": 31,
       "params": {
         "env": {
           "ATK": 6,

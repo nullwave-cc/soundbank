@@ -39,6 +39,7 @@
       "name": "RAIN STRINGS",
       "engine": "SUPER",
       "category": "pad",
+      "slot": 35,
       "params": {
         "env": {
           "ATK": 110,

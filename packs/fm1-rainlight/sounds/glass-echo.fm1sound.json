@@ -50,6 +50,7 @@
       "name": "GLASS ECHO",
       "engine": "FM6",
       "category": "motion",
+      "slot": 32,
       "params": {
         "env": {
           "ATK": 0,

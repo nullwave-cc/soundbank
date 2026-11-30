@@ -43,6 +43,7 @@
       "name": "SMOKE REED",
       "engine": "VOICE",
       "category": "lead",
+      "slot": 33,
       "params": {
         "env": {
           "ATK": 24,

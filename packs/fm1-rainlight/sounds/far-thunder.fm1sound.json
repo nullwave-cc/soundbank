@@ -38,6 +38,7 @@
       "name": "FAR THUNDER",
       "engine": "NOISE",
       "category": "hit",
+      "slot": 39,
       "params": {
         "env": {
           "ATK": 10,

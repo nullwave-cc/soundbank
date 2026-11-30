@@ -27,9 +27,12 @@ each sound exactly as it was made, and any firmware or tool that reads the stand
 `index.json` lists every pack, so a product can find the ones meant for it (`"layout": "fm1pack"` marks a pack in the
 standard).
 
-The FM-1 packs (Ochre, Gunmetal, Parallax) share the FM-1's user slots by type, each sound naming its own slot: USER
-1–3 the basses, 4–6 the motion sounds, 7–9 the leads, 10–12 the keys, 13–15 the pads, 16–18 the drums, 19–21 the
-textures, 22–24 the second basses and drones, 25–27 the hits, 28–30 the effects.
+The FM-1 packs share the FM-1's user slots, each sound naming its own slot. Ochre, Gunmetal and Parallax go by type:
+USER 1–3 the basses, 4–6 the motion sounds, 7–9 the leads, 10–12 the keys, 13–15 the pads, 16–18 the drums, 19–21 the
+textures, 22–24 the second basses and drones, 25–27 the hits, 28–30 the effects. Rainlight takes USER 31–40, in its
+own order (bass, motion, lead, keys, pad, drums, texture, drone, hit, fx). All four packs fit at once on fm1 1.0,
+which has 64 user slots; on fm1 0.1.x (32 slots) the editor puts Rainlight where there is room and says what doesn't
+fit.
 
 Small text files (presets, patch lists, sound files) can live in the pack's folder, in subfolders too, and so can a
 pack's short previews (`previews/*.mp3`, a few seconds each), so a page can play them from the pack's folder. Other

@@ -6,11 +6,11 @@ Ten sounds for the FM-1, made for nullwave's firmware, from its oscillators and 
 nullwave editor sends the whole pack in one go, or the sounds you tick, and can put the first six straight onto the
 six channels.
 
-The three FM-1 packs (Ochre, Gunmetal, Parallax) share the FM-1's 32 user slots by type, so the same kind of sound
-sits together on the FM-1: USER 1–3 the basses, 4–6 the motion sounds, 7–9 the leads, 10–12 the keys, 13–15 the
-pads, 16–18 the drums, 19–21 the textures, 22–24 the second basses and drones, 25–27 the hits, 28–30 the effects.
-In each three, Ochre comes first, then Gunmetal, then Parallax. Every pack has the same layout: its first six sounds
-are a band for channels 1–6 (bass, motion, lead, keys, pad, drums).
+Ochre, Gunmetal and Parallax share the FM-1's user slots by type, so the same kind of sound sits together on the FM-1:
+USER 1–3 the basses, 4–6 the motion sounds, 7–9 the leads, 10–12 the keys, 13–15 the pads, 16–18 the drums, 19–21 the
+textures, 22–24 the second basses and drones, 25–27 the hits, 28–30 the effects. In each three, Ochre comes first,
+then Gunmetal, then Parallax; Rainlight follows in USER 31–40 (fm1 1.0 has 64 user slots). Every pack has the same
+layout: its first six sounds are a band for channels 1–6 (bass, motion, lead, keys, pad, drums).
 
 | Slot | Sound | Category | Engine | Channel | What makes it |
 | --- | --- | --- | --- | --- | --- |

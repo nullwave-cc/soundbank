@@ -43,6 +43,7 @@
       "name": "METAL RAIN",
       "engine": "NOISE",
       "category": "texture",
+      "slot": 37,
       "params": {
         "env": {
           "ATK": 80,

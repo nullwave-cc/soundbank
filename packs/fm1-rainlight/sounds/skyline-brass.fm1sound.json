@@ -54,6 +54,7 @@
       "name": "SKYLINE BRASS",
       "engine": "SUPER",
       "category": "keys",
+      "slot": 34,
       "params": {
         "env": {
           "ATK": 40,

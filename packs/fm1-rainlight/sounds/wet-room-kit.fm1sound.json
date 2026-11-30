@@ -37,6 +37,7 @@
       "name": "WET ROOM KIT",
       "engine": "DRUM",
       "category": "drums",
+      "slot": 36,
       "params": {
         "env": {
           "ATK": 0,

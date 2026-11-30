@@ -6,10 +6,11 @@ Ten sounds for the FM-1, made for nullwave's firmware, from its oscillators and 
 layout as every nullwave FM-1 pack: its first six sounds are a band for channels 1–6 (bass, motion, lead, keys, pad,
 drums), then a texture, a drone, a hit and an effect.
 
-Ochre, Gunmetal and Parallax fill USER 1–30 by type, so Rainlight has no slots of its own: the nullwave editor sends it
-from the start you pick (by default the first ten empty user slots in a row, else USER 1), names the slots it would
-replace and asks first. You can also play any of its sounds on a channel, or put the first six on channels 1–6, without
-keeping them.
+Ochre, Gunmetal and Parallax fill USER 1–30 by type, and Rainlight has its own slots after them, USER 31–40, in the
+order of the table below: on fm1 1.0 (64 user slots) all four packs fit at once. On fm1 0.1.x, which has 32 user
+slots, the nullwave editor puts Rainlight's sounds in the slots that are free, names the slots it would replace, says
+what doesn't fit and asks first. You can also play any of its sounds on a channel, or put the first six on channels
+1–6, without keeping them.
 
 | Sound | Category | Engine | Channel | What makes it |
 | --- | --- | --- | --- | --- |

@@ -43,6 +43,7 @@
       "name": "UNDERPASS",
       "engine": "SUPER",
       "category": "drone",
+      "slot": 38,
       "params": {
         "env": {
           "ATK": 100,
