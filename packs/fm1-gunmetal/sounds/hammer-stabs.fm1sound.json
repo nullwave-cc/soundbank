@@ -10,6 +10,7 @@
     "stutter",
     "synced"
   ],
+  "preview": "../previews/hammer-stabs.mp3",
   "portable": {
     "voice": {
       "mode": "poly"

@@ -10,6 +10,7 @@
     "swell",
     "wide"
   ],
+  "preview": "../previews/tower-rise.mp3",
   "portable": {
     "voice": {
       "mode": "poly"

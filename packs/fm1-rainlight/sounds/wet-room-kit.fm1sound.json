@@ -10,6 +10,7 @@
     "reverb",
     "gated"
   ],
+  "preview": "../previews/wet-room-kit.mp3",
   "portable": {
     "voice": {
       "mode": "poly"

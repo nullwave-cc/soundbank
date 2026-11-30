@@ -10,6 +10,7 @@
     "dark",
     "detuned"
   ],
+  "preview": "../previews/underpass.mp3",
   "portable": {
     "voice": {
       "mode": "poly"

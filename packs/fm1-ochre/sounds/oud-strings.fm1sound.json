@@ -10,6 +10,7 @@
     "oud",
     "ethnic"
   ],
+  "preview": "../previews/oud-strings.mp3",
   "portable": {
     "voice": {
       "mode": "poly"

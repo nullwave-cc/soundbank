@@ -10,6 +10,7 @@
     "impact",
     "sub"
   ],
+  "preview": "../previews/stone-boom.mp3",
   "portable": {
     "voice": {
       "mode": "poly"

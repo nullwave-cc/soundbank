@@ -10,6 +10,7 @@
     "warm",
     "slow"
   ],
+  "preview": "../previews/night-sub.mp3",
   "portable": {
     "voice": {
       "mode": "mono"

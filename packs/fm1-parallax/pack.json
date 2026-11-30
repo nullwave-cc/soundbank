@@ -1,7 +1,7 @@
 {
   "fm1pack": 1,
   "title": "Parallax",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "author": "nullwave",
   "license": "MPL-2.0",
   "rights": "own",
@@ -29,62 +29,112 @@
   "used_by": [
     "fm1"
   ],
-  "release": "1.4.0",
+  "release": "1.5.0",
   "files": [
     {
       "name": "sounds/pedal-depths.fm1sound.json",
-      "bytes": 4699,
-      "sha256": "d66ba0a7d986f65e2323a882b47ee15bf35bf557b1912f102201a9f49238b6da"
+      "bytes": 4744,
+      "sha256": "bdc8e5a5daa570b3e3a082d2cf8c63f65d7a1b3792d58fb8b95bfd62b401a9d8"
     },
     {
       "name": "sounds/clockwork.fm1sound.json",
-      "bytes": 4328,
-      "sha256": "b5482db49a232766da43800be9570e31c3388f0457edbe2d7208df30bba5efc6"
+      "bytes": 4370,
+      "sha256": "35d2491ab3ea3203e93f731802d9e2c95fb190c512b9f5e164d364185a6038e6"
     },
     {
       "name": "sounds/nebula-lead.fm1sound.json",
-      "bytes": 4418,
-      "sha256": "9bb0b10d1144194ec63c118e34567ed7480ef988c6889d11547480b1717c24e5"
+      "bytes": 4462,
+      "sha256": "0ebbdf10b2bf84621895c0ab675a6d815001f084db4719f5b9002cbdbd793ceb"
     },
     {
       "name": "sounds/glass-bells.fm1sound.json",
-      "bytes": 4821,
-      "sha256": "664dd4e096c77b0facaef7d28cc50f4931c3305036614aeb1cc59f302d593c3c"
+      "bytes": 4865,
+      "sha256": "eb1b76a8ee4737c627f8773ed977a7074a824581d2fe5229f91a9e80b0358247"
     },
     {
       "name": "sounds/cathedral.fm1sound.json",
-      "bytes": 4288,
-      "sha256": "209da3f7db3cef57213a6e3742fb0725dea0b32de8012da97ffea829133723c9"
+      "bytes": 4330,
+      "sha256": "c88d55de1f7a45911bf5dc9a24a72c9fd91c875dd69390fde1bd781881d364e1"
     },
     {
       "name": "sounds/orbit-kit.fm1sound.json",
-      "bytes": 4170,
-      "sha256": "6098f038a218bec84c7f6eb5ebb97dee757d81f8a03563304563dff9c64b335f"
+      "bytes": 4212,
+      "sha256": "15720be02fc8d3e41ac4db895d7fbf17be1f63734a776e33dfc1a6044f9198ee"
     },
     {
       "name": "sounds/frozen-hours.fm1sound.json",
-      "bytes": 4413,
-      "sha256": "aec5a713a7b0eb1d5e43a8d4e2329c2dea8286ae367189ddb47d6552ed51a606"
+      "bytes": 4458,
+      "sha256": "9d7a3b348ccfaa0c0902c78077379306c37e77dd77c3fdedc0db7a109d1d333c"
     },
     {
       "name": "sounds/void-bloom.fm1sound.json",
-      "bytes": 4445,
-      "sha256": "febd90896635a28180812bc1290c8501954e9bf38229e8aa6e59f42c66247d0b"
+      "bytes": 4488,
+      "sha256": "0fc95084d03ed81c6a7563e20e611202643d2c7bcda540da8bbfc5945309a260"
     },
     {
       "name": "sounds/hull-strike.fm1sound.json",
-      "bytes": 4598,
-      "sha256": "bc36e16a4321a9d8eb1ccf0ec2fefb2910b35ae549ba515b5ae7c581c4a18b59"
+      "bytes": 4642,
+      "sha256": "ec4ef19eabdef56bbf3549624d96534d8b3d97d9a119fab468ca56938b185dc1"
     },
     {
       "name": "sounds/star-sweep.fm1sound.json",
-      "bytes": 4609,
-      "sha256": "f85b43297495c659133a50dfe6816b630a75f0a384f51fd2b62673f5ca90cedb"
+      "bytes": 4652,
+      "sha256": "ddb6e3f22f0d46781845d63b805fd5e4a25061e06199271cd4ad2c916b1a7767"
     },
     {
       "name": "banks/parallax.syx",
       "bytes": 4104,
       "sha256": "63650d499d91ed5ab96eab32791025e4fdcfc219a8a5c3ec99d0f338313e6562"
+    },
+    {
+      "name": "previews/cathedral.mp3",
+      "bytes": 37033,
+      "sha256": "0066757a510bf9819f19ff22c9585c3d324b7752bfc15a2ac70e8656372b43cd"
+    },
+    {
+      "name": "previews/clockwork.mp3",
+      "bytes": 37033,
+      "sha256": "787658fa6cb0088a3d9c658b46ffb2bd559bd25651d9da5b60cda2f74d373194"
+    },
+    {
+      "name": "previews/frozen-hours.mp3",
+      "bytes": 36824,
+      "sha256": "209d7651e9142181ca5e73a5925bf4c07dbb9a429940600f128e102f92c0648a"
+    },
+    {
+      "name": "previews/glass-bells.mp3",
+      "bytes": 37242,
+      "sha256": "75b062943e6205f656216ee38dc84410c84aee8bdf6f832df28bf1e4c8a1ea60"
+    },
+    {
+      "name": "previews/hull-strike.mp3",
+      "bytes": 32017,
+      "sha256": "1053da60c0bf8a71d804bb96552f0a4608d502c05ae3d2c4bc25abaa40d38b37"
+    },
+    {
+      "name": "previews/nebula-lead.mp3",
+      "bytes": 34107,
+      "sha256": "230b0dd654da3c862aebe638c4ade82ea42cc1a03064c7e25b90ea7c37af5dc9"
+    },
+    {
+      "name": "previews/orbit-kit.mp3",
+      "bytes": 32435,
+      "sha256": "28529d2e3cbd058c82ced1ec0b7a16327bb370cdca5ff08b8df20b7603bbfe9c"
+    },
+    {
+      "name": "previews/pedal-depths.mp3",
+      "bytes": 36406,
+      "sha256": "15f2ccafca2d0d1ac6c8a6a4184074ad9ed1ecf85961e123086ff1d08c7e9b90"
+    },
+    {
+      "name": "previews/star-sweep.mp3",
+      "bytes": 36824,
+      "sha256": "c17be05e09c24a807e63361f431d9e00d2bf2b3dd7476b012f48f0dd16eabcbc"
+    },
+    {
+      "name": "previews/void-bloom.mp3",
+      "bytes": 38496,
+      "sha256": "336e8b405b1dfbecb4620ae3354e12766169f266490191e9b0ba6c041d4281a2"
     }
   ],
   "licence": "LICENSE.txt",

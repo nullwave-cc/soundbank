@@ -10,6 +10,7 @@
     "polysynth",
     "swell"
   ],
+  "preview": "../previews/skyline-brass.mp3",
   "portable": {
     "voice": {
       "mode": "poly"

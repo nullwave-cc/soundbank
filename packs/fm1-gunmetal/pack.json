@@ -1,7 +1,7 @@
 {
   "fm1pack": 1,
   "title": "Gunmetal",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "author": "nullwave",
   "license": "MPL-2.0",
   "rights": "own",
@@ -29,62 +29,112 @@
   "used_by": [
     "fm1"
   ],
-  "release": "1.4.0",
+  "release": "1.5.0",
   "files": [
     {
       "name": "sounds/scream-growl.fm1sound.json",
-      "bytes": 5018,
-      "sha256": "755202edea6986c513fc4d0eb163c4f3da054ff3e5a4ab990d7aaa62ebb7deb1"
+      "bytes": 5063,
+      "sha256": "59ea61b0b3ff7b6a63d3b45a0a80c3b81a9646fb94cf2b36a90bc02163821a0b"
     },
     {
       "name": "sounds/rush-stutter.fm1sound.json",
-      "bytes": 4518,
-      "sha256": "257050a97f8e25a71ecc52f14abe56363632948d560613c85b731e198712c948"
+      "bytes": 4563,
+      "sha256": "a95b7476d5f1d0fdb788e796abfd2ea0624441bfd4ef18e0744bb6983ff18c31"
     },
     {
       "name": "sounds/voltage-scream.fm1sound.json",
-      "bytes": 4494,
-      "sha256": "fcfee203fa338361d55f69121590eea59d251fd550304adfc99c955121d193e1"
+      "bytes": 4541,
+      "sha256": "a7a6ccbde00df6d77133cdc7bb724095a93bc2db4c15812735b344acd8f9d9bf"
     },
     {
       "name": "sounds/hammer-stabs.fm1sound.json",
-      "bytes": 4494,
-      "sha256": "00282b359eb384cbcbbe5b153c1bc3d518390ac00b911b22aaa396ace3a2ec4d"
+      "bytes": 4539,
+      "sha256": "47dc0943f501b70fa0a9ce65faf1f18c55854bf2a7d2909b50a858ed35baa268"
     },
     {
       "name": "sounds/steel-horizon.fm1sound.json",
-      "bytes": 4412,
-      "sha256": "ccaf2cabf30882ede5ca90439f27346fab8d040739169bc6bbdf3bb7cc05497a"
+      "bytes": 4458,
+      "sha256": "22dd90cf9c8bcf34b1d7be6f0af23ec4260b03dc9a549c1cae30483e312b6b6c"
     },
     {
       "name": "sounds/breach-kit.fm1sound.json",
-      "bytes": 4089,
-      "sha256": "0799340cb8225c84cf95a96f8f93dda51e2eff0e6ae940225ae48ade770c1701"
+      "bytes": 4132,
+      "sha256": "1289a77f09965d996630ddce8305f7bf1134ebf6a5adc582cdf419f4e199058a"
     },
     {
       "name": "sounds/shrapnel.fm1sound.json",
-      "bytes": 4572,
-      "sha256": "f792613ef8f6b67e33b34304b2dcb14f28f7eaaef355f2449f8d666a542e1c52"
+      "bytes": 4613,
+      "sha256": "4b53cff8f122d5a30e846ac54df56b6949fb47d9751af3292a9d9b2c4410b145"
     },
     {
       "name": "sounds/reese-torque.fm1sound.json",
-      "bytes": 4572,
-      "sha256": "f91038d88ff5ccb4bb98e756f2af1f0da46184ae4c15c12c3a41a954d84d0986"
+      "bytes": 4617,
+      "sha256": "c95276023786fa54c51cda890110a749540e8b38b0a7524b1e99965ad17db216"
     },
     {
       "name": "sounds/warhead.fm1sound.json",
-      "bytes": 4666,
-      "sha256": "7390ca44ac23c2a949bcfd65e4538d346814d6672392e8b411f512203dea9420"
+      "bytes": 4706,
+      "sha256": "5e11001afdd5c8f6dfd648591f7c63c7decce95865eb11727121de72c7e0d1c6"
     },
     {
       "name": "sounds/tension-riser.fm1sound.json",
-      "bytes": 4447,
-      "sha256": "63c1926289010ca8ec88283361665b2bf5c114aa3adf007c3dbe2f375ecde6ce"
+      "bytes": 4493,
+      "sha256": "2b5b17b4291cfc9bd1916239d945d9c4db4671aeede0fca4779e0b0d8cbeb5de"
     },
     {
       "name": "banks/gunmetal.syx",
       "bytes": 4104,
       "sha256": "120680f9f5e12570cf5de18637215884bafcd00f5fe10303ac687dfe9dc045f4"
+    },
+    {
+      "name": "previews/breach-kit.mp3",
+      "bytes": 32435,
+      "sha256": "5e1d0c9c420c7fd69dd3df715d66548d99d0ffdf7d0211613cbee1c9f2d2f5a5"
+    },
+    {
+      "name": "previews/hammer-stabs.mp3",
+      "bytes": 37242,
+      "sha256": "b36327861ca31961a8496605bc423f838e8d073df80e4c33fc700820563a869f"
+    },
+    {
+      "name": "previews/reese-torque.mp3",
+      "bytes": 36406,
+      "sha256": "caa14d2f3fc1914de8148ad2c2bc908dc388f0fa73dea50e4174fe24f00e66e4"
+    },
+    {
+      "name": "previews/rush-stutter.mp3",
+      "bytes": 37033,
+      "sha256": "1217b295176cf41a96fcac089c70c10f3f766c9ece7a512fb3d347c8467394d5"
+    },
+    {
+      "name": "previews/scream-growl.mp3",
+      "bytes": 36406,
+      "sha256": "5e20c101248db81a1df8b55716bd025bfcd632a024bf4d7524d1994e845ea9f1"
+    },
+    {
+      "name": "previews/shrapnel.mp3",
+      "bytes": 36824,
+      "sha256": "b25966d30fc55e5ab224e4e70d0144a826f059869c252a405af050e934c9a003"
+    },
+    {
+      "name": "previews/steel-horizon.mp3",
+      "bytes": 37033,
+      "sha256": "6ca29a21c0df0b623783dfef60627480502b2e8f39b0ed1595ccfae4aa02250a"
+    },
+    {
+      "name": "previews/tension-riser.mp3",
+      "bytes": 36824,
+      "sha256": "dfba533214fbdacda1cae07fbd1ff8853655826d3cfe3111f841b50438517981"
+    },
+    {
+      "name": "previews/voltage-scream.mp3",
+      "bytes": 33898,
+      "sha256": "83e621ebe5613f30d2d9fdd2ebb10de5fa2b77012cbb30dc5c3262a83813ef23"
+    },
+    {
+      "name": "previews/warhead.mp3",
+      "bytes": 32017,
+      "sha256": "cb520b48bcda85011d3934ebb9b3ec2c32b3450de498747a6997e88163e62bf4"
     }
   ],
   "licence": "LICENSE.txt",

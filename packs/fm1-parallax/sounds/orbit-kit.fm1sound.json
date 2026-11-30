@@ -10,6 +10,7 @@
     "space",
     "soft"
   ],
+  "preview": "../previews/orbit-kit.mp3",
   "portable": {
     "voice": {
       "mode": "poly"

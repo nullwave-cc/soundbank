@@ -10,6 +10,7 @@
     "stack",
     "synced"
   ],
+  "preview": "../previews/voltage-scream.mp3",
   "portable": {
     "voice": {
       "mode": "mono"

@@ -10,6 +10,7 @@
     "metallic",
     "night"
   ],
+  "preview": "../previews/metal-rain.mp3",
   "portable": {
     "voice": {
       "mode": "poly"

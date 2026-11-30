@@ -31,10 +31,11 @@ The FM-1 packs (Ochre, Gunmetal, Parallax) share the FM-1's user slots by type, 
 1–3 the basses, 4–6 the motion sounds, 7–9 the leads, 10–12 the keys, 13–15 the pads, 16–18 the drums, 19–21 the
 textures, 22–24 the second basses and drones, 25–27 the hits, 28–30 the effects.
 
-Small text files (presets, patch lists, sound files) can live in the pack's folder, in subfolders too. Audio and
-SoundFont files are attached to the soundbank's releases, never committed, so the repository stays small. Releases are
-numbered for the whole soundbank (`1.0.0`, `1.1.0`, ...) and each one carries every pack's files. A product downloads
-from:
+Small text files (presets, patch lists, sound files) can live in the pack's folder, in subfolders too, and so can a
+pack's short previews (`previews/*.mp3`, a few seconds each), so a page can play them from the pack's folder. Other
+audio and SoundFont files are attached to the soundbank's releases, never committed, so the repository stays small.
+Releases are numbered for the whole soundbank (`1.0.0`, `1.1.0`, ...) and each one carries every pack's files. A
+product downloads from:
 
 ```
 https://github.com/nullwave-cc/soundbank/releases/download/<version>/<file>

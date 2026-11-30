@@ -10,6 +10,7 @@
     "glide",
     "evolving"
   ],
+  "preview": "../previews/nebula-lead.mp3",
   "portable": {
     "voice": {
       "mode": "legato"

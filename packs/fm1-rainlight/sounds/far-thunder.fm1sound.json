@@ -10,6 +10,7 @@
     "distant",
     "boom"
   ],
+  "preview": "../previews/far-thunder.mp3",
   "portable": {
     "voice": {
       "mode": "poly"

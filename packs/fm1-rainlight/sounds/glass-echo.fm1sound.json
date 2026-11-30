@@ -10,6 +10,7 @@
     "glass",
     "echo"
   ],
+  "preview": "../previews/glass-echo.mp3",
   "classic": {
     "kind": "dx7-voice",
     "syx": "8EMAAAEbYz4sOGMsAAAnAAAAAAAABEIABwAHYygaLGNOAAAnAAAAAAAAA1YAAgAHYzwqNmMwAAAnAAAAAAAABEgADgAIYywcLmNMAAAnAAAAAAAAA1wAAQAGYzooNGM0AAAnAAAAAAAABE4ABQAJYy4eMGNKAAAnAAAAAAAAA2MAAQAHY2NjYzIyMjIEBAEjAAAAAAAAGEdMQVNTRUNITyAt9w=="

@@ -10,6 +10,7 @@
     "glass",
     "slow"
   ],
+  "preview": "../previews/frozen-hours.mp3",
   "portable": {
     "voice": {
       "mode": "poly"

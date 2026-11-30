@@ -10,6 +10,7 @@
     "dark",
     "vast"
   ],
+  "preview": "../previews/void-bloom.mp3",
   "portable": {
     "voice": {
       "mode": "poly"

@@ -10,6 +10,7 @@
     "noise",
     "build"
   ],
+  "preview": "../previews/tension-riser.mp3",
   "portable": {
     "voice": {
       "mode": "poly"

@@ -1,7 +1,7 @@
 {
   "fm1pack": 1,
   "title": "Rainlight",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "author": "nullwave",
   "license": "MPL-2.0",
   "rights": "own",
@@ -29,62 +29,112 @@
   "used_by": [
     "fm1"
   ],
-  "release": "1.4.0",
+  "release": "1.5.0",
   "files": [
     {
       "name": "sounds/night-sub.fm1sound.json",
-      "bytes": 4561,
-      "sha256": "39b2dfe7150e451913adbc0fef95f7b482946976e7e0abeb7c1260f5a73d422e"
+      "bytes": 4603,
+      "sha256": "2e3c6154d1298326fa4b05bde0cc77c4c24966f0c035a2b4b74112b001000501"
     },
     {
       "name": "sounds/glass-echo.fm1sound.json",
-      "bytes": 4802,
-      "sha256": "3cd3d42ae219732c07b329b056677a9d247d04e0f53367f142b7c8a8b4123c8a"
+      "bytes": 4845,
+      "sha256": "14a1cc13538c46e9c2efbf73b53f2ea68701861dc4b7bb408f987db79e9800df"
     },
     {
       "name": "sounds/smoke-reed.fm1sound.json",
-      "bytes": 4432,
-      "sha256": "588820c0ceeaafc8472bda3df73bfda079c08a0961713103462f08d49fbeef7c"
+      "bytes": 4475,
+      "sha256": "2f5719d8a2bcc569ba5f516935273073a614de798d61e79eea18ef0a5dbe92b6"
     },
     {
       "name": "sounds/skyline-brass.fm1sound.json",
-      "bytes": 4651,
-      "sha256": "4c3d73b2d9bfe3e2cc46648582287569222c7f84260524163d0d4acef54ffc7c"
+      "bytes": 4697,
+      "sha256": "d7374c21532cad2ce432e875097fcddc995f9180d799f67ea79c28df6146ff8e"
     },
     {
       "name": "sounds/rain-strings.fm1sound.json",
-      "bytes": 4388,
-      "sha256": "33deb4b048a252aef2aa4e77b28b861b81419b4868a7d66433128187db575951"
+      "bytes": 4433,
+      "sha256": "c9d067024e3bc3418435906370932a1ce8e74316bc5938069624b23ad91176e5"
     },
     {
       "name": "sounds/wet-room-kit.fm1sound.json",
-      "bytes": 4163,
-      "sha256": "e9d711b11317a43ba0d82e2e280c8433d26aa7639916c6b0d8c5b6285509c020"
+      "bytes": 4208,
+      "sha256": "431161f8342068a6ec6b2d8629587b8de281dd3216260453413cde6880245701"
     },
     {
       "name": "sounds/metal-rain.fm1sound.json",
-      "bytes": 4435,
-      "sha256": "963046c590234a2791336ef45dde1a5cdddd7326269add7c7f953abb557c8abd"
+      "bytes": 4478,
+      "sha256": "f5de09e604bc650c01c186402abd401ff85c123e17d2594f1afb9e51461b6151"
     },
     {
       "name": "sounds/underpass.fm1sound.json",
-      "bytes": 4426,
-      "sha256": "d8a8564894c656fb8d5a152ddd850bcf05d810a1c7a38149c30cd03ffd4fda44"
+      "bytes": 4468,
+      "sha256": "e36772f83f7653e64c43faba936d0ea003ca965ed17604bb249ccb80a95cc1b8"
     },
     {
       "name": "sounds/far-thunder.fm1sound.json",
-      "bytes": 4244,
-      "sha256": "ad2fffaeb2b5efdba23d0ce58a8f6cbc3489337c9cdd863d08f39d6346ad4940"
+      "bytes": 4288,
+      "sha256": "4d22e373aecfe8bf1481ec4a95fbc723f089f6be8aad36210fc1c9ca8147ab44"
     },
     {
       "name": "sounds/tower-rise.fm1sound.json",
-      "bytes": 4621,
-      "sha256": "5e134c28b3321db7ac521e6e7ccc473722d78d60cdb621add6648fc727663341"
+      "bytes": 4664,
+      "sha256": "79a58db20dce1614a9dfdcf3dc139e884b891360120b0338c15093079d1930e0"
     },
     {
       "name": "banks/rainlight.syx",
       "bytes": 4104,
       "sha256": "c421fe217fc8dbb9f627559447e12231c25f7eb1648a09d33b01523d89daf9f1"
+    },
+    {
+      "name": "previews/far-thunder.mp3",
+      "bytes": 32017,
+      "sha256": "dbfe9317d1e71cb39e6b4d18227eaee2b327deb73aa2bcb36075700d36a3587d"
+    },
+    {
+      "name": "previews/glass-echo.mp3",
+      "bytes": 37033,
+      "sha256": "84993f99f1cecbe0d7994f12f1f7e4fd8ce19b9d355d9513766c2454e78e79af"
+    },
+    {
+      "name": "previews/metal-rain.mp3",
+      "bytes": 36824,
+      "sha256": "adf64d1c15c98a93523092e3c05bbfbd3f188d8b3a7da95a5416ba9fd2ea09b4"
+    },
+    {
+      "name": "previews/night-sub.mp3",
+      "bytes": 36406,
+      "sha256": "ffeaf6b718657c5b6e95c2d1b880f63821682f8dc9565b3c579f9b2684d37543"
+    },
+    {
+      "name": "previews/rain-strings.mp3",
+      "bytes": 37033,
+      "sha256": "6d15c543b24d929cd4cfcaead8e8c69ba4e7937406965669b44ede56802c9856"
+    },
+    {
+      "name": "previews/skyline-brass.mp3",
+      "bytes": 37242,
+      "sha256": "013a3a81d6b2cb0726bd50431299f96103cb932d19ad16fe92282f026e8ea779"
+    },
+    {
+      "name": "previews/smoke-reed.mp3",
+      "bytes": 34107,
+      "sha256": "733266e7e6b78195d3dd56f3713616c7b08bbecefba4fcbeffd4db896ae61daa"
+    },
+    {
+      "name": "previews/tower-rise.mp3",
+      "bytes": 36824,
+      "sha256": "491fc8755ec8fe14af0fde680ed775828fc09575991033d817ff7d6a38a27043"
+    },
+    {
+      "name": "previews/underpass.mp3",
+      "bytes": 38496,
+      "sha256": "15ebb4d75d93eb74c09867038baf77beb7f8877987e8f15a195e820eed6c7300"
+    },
+    {
+      "name": "previews/wet-room-kit.mp3",
+      "bytes": 32435,
+      "sha256": "12eba573a9eca1d8ec5338c634e1900938e655f41743a64f4462894e4677e6e2"
     }
   ],
   "licence": "LICENSE.txt",

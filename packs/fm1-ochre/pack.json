@@ -1,7 +1,7 @@
 {
   "fm1pack": 1,
   "title": "Ochre",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "author": "nullwave",
   "license": "MPL-2.0",
   "rights": "own",
@@ -29,62 +29,112 @@
   "used_by": [
     "fm1"
   ],
-  "release": "1.4.0",
+  "release": "1.5.0",
   "files": [
     {
       "name": "sounds/basalt-sub.fm1sound.json",
-      "bytes": 4539,
-      "sha256": "edc359dcfee20840e041ba6a89bea5eaa2bb6ea71bc3c3275b4ddabe19e13d99"
+      "bytes": 4582,
+      "sha256": "4dfac0bb555db834dba8ca628ae160006f034d1c4ee47901eaa207c02362cc9b"
     },
     {
       "name": "sounds/caravan.fm1sound.json",
-      "bytes": 4381,
-      "sha256": "b01e5e483842389c00e35b67e2769919c93ec19658d8d0cc1b137d13301883ec"
+      "bytes": 4421,
+      "sha256": "301482bb3dbd4bfc388bfc8b694e2f9a5e468271a0b5361e61126b30c5f3d125"
     },
     {
       "name": "sounds/sand-dervish.fm1sound.json",
-      "bytes": 5134,
-      "sha256": "cf425dc4f8c3c04e5c619b81e1f2c13211dcd37fb12bb123c964a39c12ebfeb6"
+      "bytes": 5179,
+      "sha256": "97624564f65e5c4477debb69e822b2f97b9c0b9e38d64a4069abb6dc4df47b7d"
     },
     {
       "name": "sounds/oud-strings.fm1sound.json",
-      "bytes": 4309,
-      "sha256": "906a42618d0853358935086b302a090f0fd639d4fb707b403dc8c62f0d7dac3b"
+      "bytes": 4353,
+      "sha256": "b9fd34c9a14fce01f08d126a34cdd7c4ebc21d878e648088f1460a89f01efc96"
     },
     {
       "name": "sounds/throat-choir.fm1sound.json",
-      "bytes": 4394,
-      "sha256": "383b3e19641d3cbdb1ff7db901ab8af1f451856447d07d2a19c2a4237ed6c575"
+      "bytes": 4439,
+      "sha256": "367498aa43f95ad6169b6de7ab926b6160ca541c40ffaa56c959b78530895001"
     },
     {
       "name": "sounds/ritual-drums.fm1sound.json",
-      "bytes": 4179,
-      "sha256": "82d8e2cccc2c7e069cacdfda30fe291cdd07164e8bbf74231861eef2b6c3b14d"
+      "bytes": 4224,
+      "sha256": "c074bc02d4dcd3312a249484df4559e7aec6045cefb870d504c9a49c39b97709"
     },
     {
       "name": "sounds/sandstorm.fm1sound.json",
-      "bytes": 4577,
-      "sha256": "1aee62357b2e9983a13d0f32b162dfaa73f8863bec0a897163fa0ebab830e2ec"
+      "bytes": 4619,
+      "sha256": "1a17a51fd9d99d47648b58d800d0dd388795ff2eff682d4e4133d6af34dd1980"
     },
     {
       "name": "sounds/temple-horn.fm1sound.json",
-      "bytes": 5009,
-      "sha256": "770ce55b5722d4e38d109f12d9570490252d9c316e65334212e7722e3ede3ae9"
+      "bytes": 5053,
+      "sha256": "9ccf1ec444976649914074fdf61df036f0785690773d84d0844c5fcf5dee7bce"
     },
     {
       "name": "sounds/stone-boom.fm1sound.json",
-      "bytes": 4256,
-      "sha256": "6a32df6e10286f77a30a573a2781ff8a66eb5cf5a879369cd32d1572bc8b6bc8"
+      "bytes": 4299,
+      "sha256": "3196bdef02aede1fe9e913d301de00c2d4a94e4021191706b7db5771fe332728"
     },
     {
       "name": "sounds/sirocco-surge.fm1sound.json",
-      "bytes": 4488,
-      "sha256": "479dcba624fba6e930310d93bec2cbba288a02cee06c66a380b3e906c35be417"
+      "bytes": 4534,
+      "sha256": "fef51f7c816e96f99fb4f4f127747794fd1f6103adea77f4cf7a3aa6038af8e9"
     },
     {
       "name": "banks/ochre.syx",
       "bytes": 4104,
       "sha256": "fd1850efba7bbbd61ac56ce68c26a02cedafa1caf2fcd45a012104ec2620ec04"
+    },
+    {
+      "name": "previews/basalt-sub.mp3",
+      "bytes": 36406,
+      "sha256": "fdea52be87e9cd37229702be58a45a1fe074ddf96a1f9242df9d80bdb6cee0b3"
+    },
+    {
+      "name": "previews/caravan.mp3",
+      "bytes": 37033,
+      "sha256": "4f9fad4c8b3b700eae1db37eacb7bf8dd335ec2125983715a14a95d9d309eec5"
+    },
+    {
+      "name": "previews/oud-strings.mp3",
+      "bytes": 37242,
+      "sha256": "57ba70bfe192c74484780d6cf5f7060928a61c5db8e1952f28d702246ad6d380"
+    },
+    {
+      "name": "previews/ritual-drums.mp3",
+      "bytes": 32435,
+      "sha256": "42793a1a6906ed1f63fb6d3b44223a012fb83cc1c4ef198296c49475a9cb9017"
+    },
+    {
+      "name": "previews/sand-dervish.mp3",
+      "bytes": 34107,
+      "sha256": "935c88d16335342250bb43ea772d724c81e8e97f136063ba182a75f22357a4c2"
+    },
+    {
+      "name": "previews/sandstorm.mp3",
+      "bytes": 36824,
+      "sha256": "fcddc2675f60b368c6063bf2630bb3c009aecb0ed348f9050cb22ced2105de38"
+    },
+    {
+      "name": "previews/sirocco-surge.mp3",
+      "bytes": 36824,
+      "sha256": "e863ce8ae8a2587ffb3c9c6dc9ebd61b82451cee63747a5c94fcac3c5ed1e6e7"
+    },
+    {
+      "name": "previews/stone-boom.mp3",
+      "bytes": 32017,
+      "sha256": "23b232507b14e7b7d47798f6be264f7bfbad9b0e1df5a6db32321991d3b8a902"
+    },
+    {
+      "name": "previews/temple-horn.mp3",
+      "bytes": 38496,
+      "sha256": "ffc1f45f8f92e54cb3b9ddba6b6a7cc1d5e3bb540b73a4cd743db97a75afae98"
+    },
+    {
+      "name": "previews/throat-choir.mp3",
+      "bytes": 37033,
+      "sha256": "5ab7b4abfbbae0fe7a3e4eb98a37b33745af61cf4e6fce3deececd9a032ad2ec"
     }
   ],
   "licence": "LICENSE.txt",

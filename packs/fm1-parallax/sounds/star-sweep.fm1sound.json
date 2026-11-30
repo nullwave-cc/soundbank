@@ -10,6 +10,7 @@
     "wide",
     "space"
   ],
+  "preview": "../previews/star-sweep.mp3",
   "portable": {
     "voice": {
       "mode": "poly"

@@ -10,6 +10,7 @@
     "pedal",
     "deep"
   ],
+  "preview": "../previews/pedal-depths.mp3",
   "portable": {
     "voice": {
       "mode": "poly"

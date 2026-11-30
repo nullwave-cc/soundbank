@@ -10,6 +10,7 @@
     "sax",
     "breath"
   ],
+  "preview": "../previews/smoke-reed.mp3",
   "portable": {
     "voice": {
       "mode": "legato"

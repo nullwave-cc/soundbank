@@ -21,7 +21,17 @@
         "sounds/reese-torque.fm1sound.json",
         "sounds/warhead.fm1sound.json",
         "sounds/tension-riser.fm1sound.json",
-        "banks/gunmetal.syx"
+        "banks/gunmetal.syx",
+        "previews/breach-kit.mp3",
+        "previews/hammer-stabs.mp3",
+        "previews/reese-torque.mp3",
+        "previews/rush-stutter.mp3",
+        "previews/scream-growl.mp3",
+        "previews/shrapnel.mp3",
+        "previews/steel-horizon.mp3",
+        "previews/tension-riser.mp3",
+        "previews/voltage-scream.mp3",
+        "previews/warhead.mp3"
       ],
       "layout": "fm1pack"
     },
@@ -44,7 +54,17 @@
         "sounds/temple-horn.fm1sound.json",
         "sounds/stone-boom.fm1sound.json",
         "sounds/sirocco-surge.fm1sound.json",
-        "banks/ochre.syx"
+        "banks/ochre.syx",
+        "previews/basalt-sub.mp3",
+        "previews/caravan.mp3",
+        "previews/oud-strings.mp3",
+        "previews/ritual-drums.mp3",
+        "previews/sand-dervish.mp3",
+        "previews/sandstorm.mp3",
+        "previews/sirocco-surge.mp3",
+        "previews/stone-boom.mp3",
+        "previews/temple-horn.mp3",
+        "previews/throat-choir.mp3"
       ],
       "layout": "fm1pack"
     },
@@ -67,7 +87,17 @@
         "sounds/void-bloom.fm1sound.json",
         "sounds/hull-strike.fm1sound.json",
         "sounds/star-sweep.fm1sound.json",
-        "banks/parallax.syx"
+        "banks/parallax.syx",
+        "previews/cathedral.mp3",
+        "previews/clockwork.mp3",
+        "previews/frozen-hours.mp3",
+        "previews/glass-bells.mp3",
+        "previews/hull-strike.mp3",
+        "previews/nebula-lead.mp3",
+        "previews/orbit-kit.mp3",
+        "previews/pedal-depths.mp3",
+        "previews/star-sweep.mp3",
+        "previews/void-bloom.mp3"
       ],
       "layout": "fm1pack"
     },
@@ -90,7 +120,17 @@
         "sounds/underpass.fm1sound.json",
         "sounds/far-thunder.fm1sound.json",
         "sounds/tower-rise.fm1sound.json",
-        "banks/rainlight.syx"
+        "banks/rainlight.syx",
+        "previews/far-thunder.mp3",
+        "previews/glass-echo.mp3",
+        "previews/metal-rain.mp3",
+        "previews/night-sub.mp3",
+        "previews/rain-strings.mp3",
+        "previews/skyline-brass.mp3",
+        "previews/smoke-reed.mp3",
+        "previews/tower-rise.mp3",
+        "previews/underpass.mp3",
+        "previews/wet-room-kit.mp3"
       ],
       "layout": "fm1pack"
     },

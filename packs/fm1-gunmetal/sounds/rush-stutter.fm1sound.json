@@ -10,6 +10,7 @@
     "gated",
     "synced"
   ],
+  "preview": "../previews/rush-stutter.mp3",
   "portable": {
     "voice": {
       "mode": "poly"

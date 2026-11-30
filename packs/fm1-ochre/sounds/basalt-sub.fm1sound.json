@@ -10,6 +10,7 @@
     "growl",
     "slow"
   ],
+  "preview": "../previews/basalt-sub.mp3",
   "portable": {
     "voice": {
       "mode": "mono"
