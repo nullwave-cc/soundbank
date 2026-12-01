@@ -25,7 +25,7 @@ on channels 1–6, without keeping them.
 | FAR THUNDER | hit | NOISE |   | Low noise rolling in and dropping in pitch, far away in the longest reverb. |
 | TOWER RISE | fx | SUPER |   | A wide saw stack rising in pitch and brightness while the phaser speeds up. |
 
-The pack follows the FM-1 sounds standard (github.com/nullwave-cc/fm1-sounds-standard): `pack.json`, then each sound
+The pack is in nullwave's pack format: `pack.json`, then each sound
 in `sounds/` as a `.fm1sound.json`, in the pack's order. Each sound carries nullwave's own block (`native.nullwave`:
 the preset exactly as the FM-1 keeps it, its values named as the FM-1 shows them, its category), a portable
 description in real units for other firmwares, and for FM6 sounds the patch as a DX7 voice. `banks/rainlight.syx`

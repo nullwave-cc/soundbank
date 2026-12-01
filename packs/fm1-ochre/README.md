@@ -24,7 +24,7 @@ hit and an effect.
 | USER 9 | STONE BOOM | hit | PHYS |   | A struck membrane with a deep pitch drop, driven, into a long reverb. |
 | USER 10 | SIROCCO SURGE | fx | SUPER |   | A huge detuned saw stack climbing in pitch and brightness while a 16th-note pulse grows inside it, folded. |
 
-The pack follows the FM-1 sounds standard (github.com/nullwave-cc/fm1-sounds-standard): `pack.json`, then each sound
+The pack is in nullwave's pack format: `pack.json`, then each sound
 in `sounds/` as a `.fm1sound.json`, in the pack's order. Each sound carries nullwave's own block (`native.nullwave`:
 the preset exactly as the FM-1 keeps it, its values named as the FM-1 shows them, its category and its own user slot),
 a portable description in real units for other firmwares, and for FM6 sounds the patch as a DX7 voice.

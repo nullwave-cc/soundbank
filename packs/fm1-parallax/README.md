@@ -24,7 +24,7 @@ hit and an effect.
 | USER 29 | HULL STRIKE | hit | FM6 |   | FM6 metal with a low thud, its pitch falling, echoing away. |
 | USER 30 | STAR SWEEP | fx | SUPER |   | A massive detuned saw cloud through a resonant filter that sweeps up and down over two bars, flanged, as wide as it goes. |
 
-The pack follows the FM-1 sounds standard (github.com/nullwave-cc/fm1-sounds-standard): `pack.json`, then each sound
+The pack is in nullwave's pack format: `pack.json`, then each sound
 in `sounds/` as a `.fm1sound.json`, in the pack's order. Each sound carries nullwave's own block (`native.nullwave`:
 the preset exactly as the FM-1 keeps it, its values named as the FM-1 shows them, its category and its own user slot),
 a portable description in real units for other firmwares, and for FM6 sounds the patch as a DX7 voice.

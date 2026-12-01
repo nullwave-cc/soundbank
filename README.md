@@ -18,14 +18,13 @@ Each pack has its own folder in `packs/`, with:
 - `LICENSE.txt`: the pack's own licence. Packs come from different authors, so each keeps its terms.
 - `pack.json`: its files, with their sizes and SHA-256, and the release they are attached to.
 
-The FM-1 packs follow the [FM-1 sounds standard](https://github.com/nullwave-cc/fm1-sounds-standard): their
-`pack.json` is also the standard's (`fm1pack`, the sounds in order, the licence, the rights), each sound is a
-`sounds/<name>.fm1sound.json` and `banks/<pack>.syx` holds the pack's FM6 sounds as a DX7 32-voice bank. nullwave's own
-layout (the user slots, the channels, the pack's short name) is in the `native.nullwave` blocks, so the editor plays
-each sound exactly as it was made, and any firmware or tool that reads the standard gets the sounds too.
+The FM-1 packs are in nullwave's pack format: their `pack.json` says `fm1pack` (the sounds in order, the licence, the
+rights), each sound is a `sounds/<name>.fm1sound.json` and `banks/<pack>.syx` holds the pack's FM6 sounds as a DX7
+32-voice bank. nullwave's own layout (the user slots, the channels, the pack's short name) is in the `native.nullwave`
+blocks, so the editor plays each sound exactly as it was made.
 
-`index.json` lists every pack, so a product can find the ones meant for it (`"layout": "fm1pack"` marks a pack in the
-standard).
+`index.json` lists every pack, so a product can find the ones meant for it (`"layout": "fm1pack"` marks a pack in
+nullwave's pack format).
 
 The FM-1 packs each take a block of ten user slots, in the same order (bass, motion, lead, keys, pad, drums, texture,
 drone, hit, fx): Ochre USER 1–10, Gunmetal 11–20, Parallax 21–30, Rainlight 31–40. All four fit at once on fm1 1.0,
