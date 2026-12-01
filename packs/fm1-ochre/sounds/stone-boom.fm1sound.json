@@ -38,7 +38,7 @@
       "name": "STONE BOOM",
       "engine": "PHYS",
       "category": "hit",
-      "slot": 25,
+      "slot": 9,
       "params": {
         "env": {
           "ATK": 0,

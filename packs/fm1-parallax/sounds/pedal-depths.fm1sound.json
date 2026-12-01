@@ -57,7 +57,7 @@
       "name": "PEDAL DEPTHS",
       "engine": "WHEEL",
       "category": "bass",
-      "slot": 3,
+      "slot": 21,
       "params": {
         "env": {
           "ATK": 10,

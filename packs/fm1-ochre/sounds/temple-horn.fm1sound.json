@@ -55,7 +55,7 @@
       "name": "TEMPLE HORN",
       "engine": "FM6",
       "category": "drone",
-      "slot": 22,
+      "slot": 8,
       "params": {
         "env": {
           "ATK": 40,

@@ -37,7 +37,7 @@
       "name": "ORBIT KIT",
       "engine": "DRUM",
       "category": "drums",
-      "slot": 18,
+      "slot": 26,
       "params": {
         "env": {
           "ATK": 0,

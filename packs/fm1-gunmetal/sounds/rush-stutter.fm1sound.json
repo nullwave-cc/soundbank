@@ -47,7 +47,7 @@
       "name": "RUSH STUTTER",
       "engine": "SUPER",
       "category": "motion",
-      "slot": 5,
+      "slot": 12,
       "params": {
         "env": {
           "ATK": 0,

@@ -37,7 +37,7 @@
       "name": "BREACH KIT",
       "engine": "DRUM",
       "category": "drums",
-      "slot": 17,
+      "slot": 16,
       "params": {
         "env": {
           "ATK": 0,

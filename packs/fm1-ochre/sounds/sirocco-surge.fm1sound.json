@@ -45,7 +45,7 @@
       "name": "SIROCCO SURGE",
       "engine": "SUPER",
       "category": "fx",
-      "slot": 28,
+      "slot": 10,
       "params": {
         "env": {
           "ATK": 60,

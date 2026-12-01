@@ -49,7 +49,7 @@
       "name": "SHRAPNEL",
       "engine": "NOISE",
       "category": "texture",
-      "slot": 20,
+      "slot": 17,
       "params": {
         "env": {
           "ATK": 30,

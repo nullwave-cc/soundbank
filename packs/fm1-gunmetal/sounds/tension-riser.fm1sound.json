@@ -43,7 +43,7 @@
       "name": "TENSION RISER",
       "engine": "NOISE",
       "category": "fx",
-      "slot": 29,
+      "slot": 20,
       "params": {
         "env": {
           "ATK": 100,

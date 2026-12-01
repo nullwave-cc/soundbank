@@ -42,7 +42,7 @@
       "name": "HULL STRIKE",
       "engine": "FM6",
       "category": "hit",
-      "slot": 27,
+      "slot": 29,
       "params": {
         "env": {
           "ATK": 0,

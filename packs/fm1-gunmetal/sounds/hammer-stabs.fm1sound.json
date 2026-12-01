@@ -45,7 +45,7 @@
       "name": "HAMMER STABS",
       "engine": "SUPER",
       "category": "keys",
-      "slot": 11,
+      "slot": 14,
       "params": {
         "env": {
           "ATK": 0,

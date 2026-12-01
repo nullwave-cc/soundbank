@@ -37,7 +37,7 @@
       "name": "CLOCKWORK",
       "engine": "PHYS",
       "category": "motion",
-      "slot": 6,
+      "slot": 22,
       "params": {
         "env": {
           "ATK": 0,

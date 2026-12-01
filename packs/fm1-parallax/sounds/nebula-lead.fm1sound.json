@@ -39,7 +39,7 @@
       "name": "NEBULA LEAD",
       "engine": "SUPER",
       "category": "lead",
-      "slot": 9,
+      "slot": 23,
       "params": {
         "env": {
           "ATK": 20,

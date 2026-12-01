@@ -55,7 +55,7 @@
       "name": "REESE TORQUE",
       "engine": "SUPER",
       "category": "bass",
-      "slot": 23,
+      "slot": 18,
       "params": {
         "env": {
           "ATK": 2,

@@ -50,7 +50,7 @@
       "name": "GLASS BELLS",
       "engine": "FM6",
       "category": "keys",
-      "slot": 12,
+      "slot": 24,
       "params": {
         "env": {
           "ATK": 0,

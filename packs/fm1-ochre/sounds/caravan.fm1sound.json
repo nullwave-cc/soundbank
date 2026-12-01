@@ -39,7 +39,7 @@
       "name": "CARAVAN",
       "engine": "PHYS",
       "category": "motion",
-      "slot": 4,
+      "slot": 2,
       "params": {
         "env": {
           "ATK": 0,

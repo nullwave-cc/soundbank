@@ -39,7 +39,7 @@
       "name": "FROZEN HOURS",
       "engine": "SUPER",
       "category": "texture",
-      "slot": 21,
+      "slot": 27,
       "params": {
         "env": {
           "ATK": 100,

@@ -33,53 +33,53 @@
   "files": [
     {
       "name": "sounds/scream-growl.fm1sound.json",
-      "bytes": 5063,
-      "sha256": "59ea61b0b3ff7b6a63d3b45a0a80c3b81a9646fb94cf2b36a90bc02163821a0b"
+      "bytes": 5064,
+      "sha256": "527b26705c08a65929f80190652331f11a638f9d8a8c660a3f82bc1579951c0c"
     },
     {
       "name": "sounds/rush-stutter.fm1sound.json",
-      "bytes": 4563,
-      "sha256": "a95b7476d5f1d0fdb788e796abfd2ea0624441bfd4ef18e0744bb6983ff18c31"
+      "bytes": 4564,
+      "sha256": "be31d81cb1a5044234cf357d0808c006532025b216db8704c9f0fa7d99b40eef"
     },
     {
       "name": "sounds/voltage-scream.fm1sound.json",
-      "bytes": 4541,
-      "sha256": "a7a6ccbde00df6d77133cdc7bb724095a93bc2db4c15812735b344acd8f9d9bf"
+      "bytes": 4542,
+      "sha256": "023d1b7926d8cb196f86dbdf734f1321175c5e86f0e760dfef93c12cd73c4272"
     },
     {
       "name": "sounds/hammer-stabs.fm1sound.json",
       "bytes": 4539,
-      "sha256": "47dc0943f501b70fa0a9ce65faf1f18c55854bf2a7d2909b50a858ed35baa268"
+      "sha256": "aebc3729a7d787cd096bd6da5fe2b888308e98e88becef4c431394d65e61a4f3"
     },
     {
       "name": "sounds/steel-horizon.fm1sound.json",
       "bytes": 4458,
-      "sha256": "22dd90cf9c8bcf34b1d7be6f0af23ec4260b03dc9a549c1cae30483e312b6b6c"
+      "sha256": "4735e247a7c458cdf9c080fd602d4ad0dabea948b54966b5d15429b071b24bef"
     },
     {
       "name": "sounds/breach-kit.fm1sound.json",
       "bytes": 4132,
-      "sha256": "1289a77f09965d996630ddce8305f7bf1134ebf6a5adc582cdf419f4e199058a"
+      "sha256": "d7a0d9ff0e07d4d1b0db764df1a58affc54c98f48e9772e37a6e9e83fd551ab4"
     },
     {
       "name": "sounds/shrapnel.fm1sound.json",
       "bytes": 4613,
-      "sha256": "4b53cff8f122d5a30e846ac54df56b6949fb47d9751af3292a9d9b2c4410b145"
+      "sha256": "fa9f7e234910b758b122f6d7b1e3b9a5791763c4f3c55b9565b861fda70ed8e8"
     },
     {
       "name": "sounds/reese-torque.fm1sound.json",
       "bytes": 4617,
-      "sha256": "c95276023786fa54c51cda890110a749540e8b38b0a7524b1e99965ad17db216"
+      "sha256": "ab43a7a09eb2ae4c6c37fa56898a740653770d02d7d762ce515c01ba42631090"
     },
     {
       "name": "sounds/warhead.fm1sound.json",
       "bytes": 4706,
-      "sha256": "5e11001afdd5c8f6dfd648591f7c63c7decce95865eb11727121de72c7e0d1c6"
+      "sha256": "c70164bef8279ddc5d5c6d618965d3192be95fcdf17cbd20500ce307290168b3"
     },
     {
       "name": "sounds/tension-riser.fm1sound.json",
       "bytes": 4493,
-      "sha256": "2b5b17b4291cfc9bd1916239d945d9c4db4671aeede0fca4779e0b0d8cbeb5de"
+      "sha256": "bf3fd8acb822baaef8caf4c80eb74f1eaff5d566457d3ed6766be0e3a1aeb192"
     },
     {
       "name": "banks/gunmetal.syx",
@@ -141,7 +141,7 @@
   "native": {
     "nullwave": {
       "name": "gunmetal",
-      "first_slot": 2,
+      "first_slot": 11,
       "channels": [
         {
           "channel": 1,

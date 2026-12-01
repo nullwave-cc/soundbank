@@ -42,7 +42,7 @@
       "name": "WARHEAD",
       "engine": "FM6",
       "category": "hit",
-      "slot": 26,
+      "slot": 19,
       "params": {
         "env": {
           "ATK": 0,

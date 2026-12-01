@@ -45,7 +45,7 @@
       "name": "VOLTAGE SCREAM",
       "engine": "SUPER",
       "category": "lead",
-      "slot": 8,
+      "slot": 13,
       "params": {
         "env": {
           "ATK": 0,

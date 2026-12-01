@@ -60,7 +60,7 @@
       "name": "SAND DERVISH",
       "engine": "FM6",
       "category": "lead",
-      "slot": 7,
+      "slot": 3,
       "params": {
         "env": {
           "ATK": 0,

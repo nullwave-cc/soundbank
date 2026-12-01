@@ -39,7 +39,7 @@
       "name": "CATHEDRAL",
       "engine": "WHEEL",
       "category": "pad",
-      "slot": 15,
+      "slot": 25,
       "params": {
         "env": {
           "ATK": 60,

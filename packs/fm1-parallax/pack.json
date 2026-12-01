@@ -33,48 +33,48 @@
   "files": [
     {
       "name": "sounds/pedal-depths.fm1sound.json",
-      "bytes": 4744,
-      "sha256": "bdc8e5a5daa570b3e3a082d2cf8c63f65d7a1b3792d58fb8b95bfd62b401a9d8"
+      "bytes": 4745,
+      "sha256": "f9d99a473f78e050ca872317e7dff893f151b36c6dbdeaa0f5262bbff581c1df"
     },
     {
       "name": "sounds/clockwork.fm1sound.json",
-      "bytes": 4370,
-      "sha256": "35d2491ab3ea3203e93f731802d9e2c95fb190c512b9f5e164d364185a6038e6"
+      "bytes": 4371,
+      "sha256": "f8be55808c9570bcdafb23b95e4e2226d8026ed1820a1fe634e83fd4368496e6"
     },
     {
       "name": "sounds/nebula-lead.fm1sound.json",
-      "bytes": 4462,
-      "sha256": "0ebbdf10b2bf84621895c0ab675a6d815001f084db4719f5b9002cbdbd793ceb"
+      "bytes": 4463,
+      "sha256": "2cae9dff5d37188419a03b18e0c3b743c05ed352230e78a52d002133a151c923"
     },
     {
       "name": "sounds/glass-bells.fm1sound.json",
       "bytes": 4865,
-      "sha256": "eb1b76a8ee4737c627f8773ed977a7074a824581d2fe5229f91a9e80b0358247"
+      "sha256": "dd9ba8dd6eacc43aae58730a7b2a9048f5c835badab58a684902dbf8fd8cac4c"
     },
     {
       "name": "sounds/cathedral.fm1sound.json",
       "bytes": 4330,
-      "sha256": "c88d55de1f7a45911bf5dc9a24a72c9fd91c875dd69390fde1bd781881d364e1"
+      "sha256": "e14ba089442ac4033d8cd406612229aacc2a7e1100566307169a0dbed22a20ea"
     },
     {
       "name": "sounds/orbit-kit.fm1sound.json",
       "bytes": 4212,
-      "sha256": "15720be02fc8d3e41ac4db895d7fbf17be1f63734a776e33dfc1a6044f9198ee"
+      "sha256": "934c3d90e3ae381633acf823d7f11fc4c08789796fdba6244690ea366c3c12a6"
     },
     {
       "name": "sounds/frozen-hours.fm1sound.json",
       "bytes": 4458,
-      "sha256": "9d7a3b348ccfaa0c0902c78077379306c37e77dd77c3fdedc0db7a109d1d333c"
+      "sha256": "6252ff8a9b4587bbd93a2ec64a2addfffc134b4e0ab57472992d87b9cfa7bc2e"
     },
     {
       "name": "sounds/void-bloom.fm1sound.json",
       "bytes": 4488,
-      "sha256": "0fc95084d03ed81c6a7563e20e611202643d2c7bcda540da8bbfc5945309a260"
+      "sha256": "8ec2d2a6e4669224563047b7bc326e8e277477becf849da3f44dfb67bbb61242"
     },
     {
       "name": "sounds/hull-strike.fm1sound.json",
       "bytes": 4642,
-      "sha256": "ec4ef19eabdef56bbf3549624d96534d8b3d97d9a119fab468ca56938b185dc1"
+      "sha256": "d5171a99b9391ab9ab7ff819551ad86c3d042726155e8c2a5a940d9bb9224248"
     },
     {
       "name": "sounds/star-sweep.fm1sound.json",
@@ -141,7 +141,7 @@
   "native": {
     "nullwave": {
       "name": "parallax",
-      "first_slot": 3,
+      "first_slot": 21,
       "channels": [
         {
           "channel": 1,

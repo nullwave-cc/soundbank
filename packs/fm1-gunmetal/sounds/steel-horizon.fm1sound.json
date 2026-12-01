@@ -39,7 +39,7 @@
       "name": "STEEL HORIZON",
       "engine": "SUPER",
       "category": "pad",
-      "slot": 14,
+      "slot": 15,
       "params": {
         "env": {
           "ATK": 70,

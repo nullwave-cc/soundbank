@@ -37,7 +37,7 @@
       "name": "RITUAL DRUMS",
       "engine": "DRUM",
       "category": "drums",
-      "slot": 16,
+      "slot": 6,
       "params": {
         "env": {
           "ATK": 0,

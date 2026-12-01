@@ -39,7 +39,7 @@
       "name": "THROAT CHOIR",
       "engine": "VOICE",
       "category": "pad",
-      "slot": 13,
+      "slot": 5,
       "params": {
         "env": {
           "ATK": 80,

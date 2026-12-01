@@ -35,7 +35,7 @@
       "name": "OUD STRINGS",
       "engine": "PHYS",
       "category": "keys",
-      "slot": 10,
+      "slot": 4,
       "params": {
         "env": {
           "ATK": 0,

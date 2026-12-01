@@ -43,7 +43,7 @@
       "name": "VOID BLOOM",
       "engine": "SUPER",
       "category": "drone",
-      "slot": 24,
+      "slot": 28,
       "params": {
         "env": {
           "ATK": 90,
